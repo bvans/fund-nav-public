@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T21:22:57+08:00",
+  "generated_at": "2026-12-02T23:11:35+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
-  "fund_count": 23972,
+  "fund_count": 23986,
   "newest_bulk_nav_date": "2026-12-02",
   "funds": [
     {
@@ -53,10 +53,10 @@
       "code": "000008",
       "name": "嘉实中证500ETF联接A",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.942,
-      "accum_nav": 2.008,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.9629,
+      "accum_nav": 2.0289,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "000011",
@@ -2249,10 +2249,10 @@
       "code": "000477",
       "name": "广发主题领先混合A",
       "type": "混合型-灵活",
-      "nav_date": "2026-12-01",
-      "unit_nav": 2.2318,
-      "accum_nav": 2.2318,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 2.2243,
+      "accum_nav": 2.2243,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "000478",
@@ -4204,8 +4204,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 2.052,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.052,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "000965",
@@ -5977,8 +5977,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.599,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.85,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001258",
@@ -5986,8 +5986,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.534,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.766,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001261",
@@ -6058,8 +6058,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 2.5106,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.6056,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001275",
@@ -6697,8 +6697,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0262,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1487,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001369",
@@ -6706,8 +6706,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0272,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3057,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001370",
@@ -7750,8 +7750,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.5763,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.8474,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001548",
@@ -7865,10 +7865,10 @@
       "code": "001564",
       "name": "东方红京东大数据混合A",
       "type": "混合型-灵活",
-      "nav_date": "2026-12-01",
-      "unit_nav": 3.776,
-      "accum_nav": 3.776,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 3.785,
+      "accum_nav": 3.785,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001566",
@@ -8227,8 +8227,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 2.732,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.732,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001628",
@@ -8774,19 +8774,19 @@
       "code": "001721",
       "name": "工银新增益混合",
       "type": "混合型-偏债",
-      "nav_date": "2026-12-01",
+      "nav_date": "2026-12-02",
       "unit_nav": 1.439,
       "accum_nav": 1.439,
-      "source": "eastmoney:lsjz-repair"
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001722",
       "name": "工银银和利混合",
       "type": "混合型-偏债",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.981,
-      "accum_nav": 1.981,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.985,
+      "accum_nav": 1.985,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "001723",
@@ -11629,8 +11629,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0289,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3226,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002270",
@@ -11836,8 +11836,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0571,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3151,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002303",
@@ -12043,8 +12043,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0669,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2843,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002339",
@@ -12574,8 +12574,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.023,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.323,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002446",
@@ -12790,8 +12790,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6728,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6728,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002495",
@@ -12826,8 +12826,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 1.636,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.666,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002501",
@@ -12943,8 +12943,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2023,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3723,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002528",
@@ -13330,8 +13330,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 2.1105,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.3285,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002598",
@@ -13564,8 +13564,8 @@
       "type": "债券型-利率债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1093,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.4067,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002639",
@@ -13681,8 +13681,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1022,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3572,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002660",
@@ -13690,8 +13690,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.4658,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6658,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002661",
@@ -13699,8 +13699,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0856,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3319,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002662",
@@ -13762,8 +13762,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2096,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.444,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002669",
@@ -13987,8 +13987,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.263,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.35,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002721",
@@ -13996,8 +13996,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2297,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3057,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002723",
@@ -14194,8 +14194,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1364,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2644,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002770",
@@ -14887,8 +14887,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.7616,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.84,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "002925",
@@ -17299,8 +17299,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1906,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.4476,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "003432",
@@ -18053,9 +18053,9 @@
       "code": "003606",
       "name": "海富通全球收益债券美元",
       "type": "QDII-纯债",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.1378,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.1372,
+      "accum_nav": 0.1372,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -18170,18 +18170,18 @@
       "code": "003630",
       "name": "摩根全球多元配置(QDII-FOF)美元现钞",
       "type": "QDII-混合平衡",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.2669,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2681,
+      "accum_nav": 0.2681,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "003631",
       "name": "摩根全球多元配置(QDII-FOF)美元现汇",
       "type": "QDII-混合平衡",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.2669,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2681,
+      "accum_nav": 0.2681,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -18217,8 +18217,8 @@
       "type": "债券型-信用债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1021,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3561,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "003641",
@@ -18370,8 +18370,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0746,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.342,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "003672",
@@ -18379,8 +18379,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0822,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3112,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "003673",
@@ -19405,8 +19405,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0871,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.4042,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "003953",
@@ -19414,8 +19414,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0984,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3666,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "003956",
@@ -20215,8 +20215,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.019,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.376,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "004141",
@@ -20224,8 +20224,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0384,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3822,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "004142",
@@ -20620,8 +20620,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0368,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2555,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "004243",
@@ -25543,8 +25543,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0411,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3186,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005340",
@@ -25552,8 +25552,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0389,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3548,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005341",
@@ -25849,8 +25849,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1619,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.4501,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005390",
@@ -26110,8 +26110,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0627,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3212,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005443",
@@ -27122,6 +27122,24 @@
       "source": "eastmoney:lsjz-repair"
     },
     {
+      "code": "005614",
+      "name": "摩根富时发达市场REITs指数(QDII)美钞",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2205,
+      "accum_nav": 0.2205,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
+      "code": "005615",
+      "name": "摩根富时发达市场REITs指数(QDII)美汇",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2205,
+      "accum_nav": 0.2205,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
       "code": "005616",
       "name": "东方量化成长灵活配置混合A",
       "type": "混合型-灵活",
@@ -27811,8 +27829,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0106,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3372,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005711",
@@ -27856,8 +27874,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6398,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.7698,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005718",
@@ -29602,8 +29620,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.667,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.739,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005985",
@@ -29611,8 +29629,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6012,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6722,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005988",
@@ -29620,8 +29638,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0828,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3398,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005989",
@@ -29629,8 +29647,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0957,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3027,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "005990",
@@ -31996,8 +32014,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.5493,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.5493,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "006367",
@@ -37367,9 +37385,9 @@
       "code": "007140",
       "name": "富国全球债券(QDII)美元现汇",
       "type": "QDII-混合债",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.1858,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.1849,
+      "accum_nav": 0.1959,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -39727,8 +39745,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1129,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3429,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "007496",
@@ -41509,8 +41527,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.5256,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.5256,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "007771",
@@ -41518,8 +41536,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.5102,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.5102,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "007772",
@@ -43300,8 +43318,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0821,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2261,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008043",
@@ -43309,8 +43327,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1197,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2187,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008044",
@@ -43354,8 +43372,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.2369,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.2369,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008051",
@@ -43363,8 +43381,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.2304,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.2304,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008052",
@@ -44200,8 +44218,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.818,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.818,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008179",
@@ -44209,8 +44227,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7952,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7952,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008180",
@@ -44218,8 +44236,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6315,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8045,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008181",
@@ -44227,8 +44245,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6142,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7872,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008182",
@@ -44452,8 +44470,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 1.609,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.609,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008222",
@@ -44461,8 +44479,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6443,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.7443,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008223",
@@ -45440,9 +45458,9 @@
       "code": "008368",
       "name": "富国亚洲收益债券(QDII)美元现汇",
       "type": "QDII-纯债",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.1567,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.1566,
+      "accum_nav": 0.1657,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -45595,8 +45613,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0508,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2072,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008394",
@@ -46333,8 +46351,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0751,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2221,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008519",
@@ -47584,8 +47602,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9489,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.2896,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008729",
@@ -47593,8 +47611,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9536,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.2993,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008730",
@@ -48304,8 +48322,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 0.5598,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.5598,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008843",
@@ -48313,8 +48331,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 0.5459,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.5459,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008844",
@@ -48691,8 +48709,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0109,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1696,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008897",
@@ -49384,8 +49402,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.258,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.258,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008998",
@@ -49393,8 +49411,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2253,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2253,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "008999",
@@ -50158,8 +50176,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0783,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1934,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009106",
@@ -50714,9 +50732,9 @@
       "code": "009193",
       "name": "富国红利精选混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.2575,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2591,
+      "accum_nav": 0.2591,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -51346,8 +51364,8 @@
       "type": "债券型-利率债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0769,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2277,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009279",
@@ -51355,8 +51373,8 @@
       "type": "债券型-利率债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0797,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2145,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009284",
@@ -51922,8 +51940,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1842,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1842,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009359",
@@ -51931,8 +51949,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1552,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1552,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009360",
@@ -53038,8 +53056,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8652,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8652,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009540",
@@ -53047,8 +53065,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8381,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8381,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009541",
@@ -55574,10 +55592,10 @@
       "code": "009895",
       "name": "摩根瑞盛87个月定期开放债券",
       "type": "债券型-长债",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.171,
-      "accum_nav": 1.271,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1711,
+      "accum_nav": 1.2711,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "009896",
@@ -57538,8 +57556,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0105,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0105,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "010182",
@@ -57547,8 +57565,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9622,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9622,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "010183",
@@ -59464,8 +59482,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.8501,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.8501,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "010462",
@@ -60335,9 +60353,9 @@
       "code": "010583",
       "name": "富国蓝筹精选股票(QDII)美元",
       "type": "QDII-普通股票",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.3534,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.3545,
+      "accum_nav": 0.3545,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -60389,9 +60407,9 @@
       "code": "010591",
       "name": "富国中国中小盘混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.4115,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.4113,
+      "accum_nav": 0.4113,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -60598,8 +60616,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.603,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.603,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "010618",
@@ -60607,8 +60625,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.5852,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.5852,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "010619",
@@ -60794,9 +60812,9 @@
       "code": "010645",
       "name": "富国全球健康生活主题混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.1178,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.1186,
+      "accum_nav": 0.1186,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -61750,8 +61768,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1848,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1848,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "010782",
@@ -61759,8 +61777,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1434,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1434,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "010783",
@@ -63316,8 +63334,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.2922,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.2922,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011003",
@@ -63325,8 +63343,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.2857,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.2857,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011004",
@@ -65690,10 +65708,10 @@
       "code": "011313",
       "name": "东方红启华三年持有混合B",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 4.407,
-      "accum_nav": 4.407,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 4.4112,
+      "accum_nav": 4.4112,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011314",
@@ -66781,8 +66799,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7095,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7095,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011467",
@@ -66790,8 +66808,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6894,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6894,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011468",
@@ -67771,8 +67789,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8775,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8775,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011604",
@@ -67780,8 +67798,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8528,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8528,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011605",
@@ -68093,19 +68111,19 @@
       "code": "011649",
       "name": "易方达逆向投资混合A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9831,
-      "accum_nav": 0.9831,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9896,
+      "accum_nav": 0.9896,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011650",
       "name": "易方达逆向投资混合C",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9605,
-      "accum_nav": 0.9605,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9668,
+      "accum_nav": 0.9668,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011651",
@@ -69373,8 +69391,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9662,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9662,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011821",
@@ -69382,8 +69400,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9241,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9241,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011822",
@@ -70127,19 +70145,19 @@
       "code": "011911",
       "name": "华夏消费优选混合A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.5856,
-      "accum_nav": 0.5856,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.5889,
+      "accum_nav": 0.5889,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011912",
       "name": "华夏消费优选混合C",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.5634,
-      "accum_nav": 0.5634,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.5666,
+      "accum_nav": 0.5666,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011913",
@@ -70534,8 +70552,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0847,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1973,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "011961",
@@ -71029,8 +71047,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0681,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0681,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012024",
@@ -71038,8 +71056,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0398,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0398,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012025",
@@ -71047,8 +71065,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1368,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1368,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012026",
@@ -71056,8 +71074,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1193,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1193,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012027",
@@ -71324,9 +71342,9 @@
       "code": "012061",
       "name": "富国全球消费精选混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.2157,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2147,
+      "accum_nav": 0.2147,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -73900,8 +73918,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1604,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1604,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012396",
@@ -73909,8 +73927,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1479,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1479,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012397",
@@ -74683,8 +74701,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.45,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.45,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012497",
@@ -74692,8 +74710,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.4406,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.4406,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012498",
@@ -76114,8 +76132,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.3029,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3029,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012697",
@@ -76123,8 +76141,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2752,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2752,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012698",
@@ -77138,19 +77156,19 @@
       "code": "012839",
       "name": "东方红智华三年持有混合A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.019,
-      "accum_nav": 1.019,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0201,
+      "accum_nav": 1.0201,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012840",
       "name": "东方红智华三年持有混合C",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.0004,
-      "accum_nav": 1.0004,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0014,
+      "accum_nav": 1.0014,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012842",
@@ -77743,8 +77761,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7796,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7796,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012912",
@@ -77752,8 +77770,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7673,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7673,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012913",
@@ -78299,19 +78317,19 @@
       "code": "012979",
       "name": "大成恒生科技ETF发起式联接A",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.5697,
-      "accum_nav": 0.5697,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.5625,
+      "accum_nav": 0.5625,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012980",
       "name": "大成恒生科技ETF发起式联接C",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.5598,
-      "accum_nav": 0.5598,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.5527,
+      "accum_nav": 0.5527,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "012981",
@@ -78706,8 +78724,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.702,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.702,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013050",
@@ -78715,8 +78733,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6838,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6838,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013051",
@@ -79831,8 +79849,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0911,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1326,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013214",
@@ -81847,8 +81865,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8592,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8592,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013491",
@@ -81856,8 +81874,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8421,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8421,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013492",
@@ -83089,8 +83107,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 0.982,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.982,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013658",
@@ -83098,8 +83116,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9624,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9624,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013661",
@@ -83566,8 +83584,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.4439,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.5849,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013745",
@@ -83593,8 +83611,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1909,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2829,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013748",
@@ -83602,8 +83620,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6484,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6484,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013751",
@@ -84340,8 +84358,8 @@
       "type": "FOF-进取型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7701,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7701,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013850",
@@ -84349,8 +84367,8 @@
       "type": "FOF-进取型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7563,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7563,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013851",
@@ -84754,8 +84772,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0319,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0319,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013911",
@@ -84763,8 +84781,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0066,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0066,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013912",
@@ -84772,8 +84790,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1193,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1193,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013913",
@@ -84781,8 +84799,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0975,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0975,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "013914",
@@ -87247,8 +87265,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1557,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1557,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "014249",
@@ -87256,8 +87274,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1444,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1444,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "014250",
@@ -92098,8 +92116,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6255,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6255,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "014939",
@@ -92107,8 +92125,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.5953,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.5953,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "014942",
@@ -93223,8 +93241,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.133,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.133,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015082",
@@ -93232,8 +93250,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1225,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1225,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015083",
@@ -93718,8 +93736,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0949,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0949,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015146",
@@ -93727,8 +93745,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0768,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0768,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015147",
@@ -94739,6 +94757,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "015299",
+      "name": "华夏纳斯达克100ETF发起式联接(QDII)A",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 1.8853,
+      "accum_nav": 1.8853,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
+      "code": "015300",
+      "name": "华夏纳斯达克100ETF发起式联接(QDII)C",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 1.8593,
+      "accum_nav": 1.8593,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
       "code": "015301",
       "name": "博时双季乐六个月持有期债券A",
       "type": "债券型-长债",
@@ -94987,8 +95023,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0357,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0835,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015341",
@@ -94996,8 +95032,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0301,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0788,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015342",
@@ -95005,8 +95041,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0605,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0711,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015343",
@@ -96130,8 +96166,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1847,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1847,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015508",
@@ -96139,8 +96175,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1689,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1689,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015510",
@@ -98884,8 +98920,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0814,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0814,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015907",
@@ -98893,8 +98929,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0721,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0721,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015908",
@@ -98929,8 +98965,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1703,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1703,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015912",
@@ -98938,8 +98974,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1468,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1468,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015913",
@@ -98974,8 +99010,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.113,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.113,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015918",
@@ -98983,8 +99019,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1038,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1038,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015923",
@@ -99163,8 +99199,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 2.697,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.697,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015947",
@@ -99172,8 +99208,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.7985,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.7985,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "015948",
@@ -99703,8 +99739,8 @@
       "type": "债券型-利率债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0337,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1307,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016024",
@@ -101521,8 +101557,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1381,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1381,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016302",
@@ -101530,8 +101566,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1308,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1308,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016303",
@@ -105049,8 +105085,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1248,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1248,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016817",
@@ -105058,8 +105094,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1159,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1159,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016818",
@@ -106102,8 +106138,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.072,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.072,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016969",
@@ -106111,26 +106147,26 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0646,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0646,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016970",
       "name": "华夏恒生生物科技ETF发起式联接(QDII)A",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.0892,
-      "accum_nav": 1.0892,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0893,
+      "accum_nav": 1.0893,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016971",
       "name": "华夏恒生生物科技ETF发起式联接(QDII)C",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.0762,
-      "accum_nav": 1.0762,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0763,
+      "accum_nav": 1.0763,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "016978",
@@ -109151,10 +109187,10 @@
       "code": "017535",
       "name": "东方红京东大数据混合C",
       "type": "混合型-灵活",
-      "nav_date": "2026-12-01",
-      "unit_nav": 3.702,
-      "accum_nav": 3.702,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 3.71,
+      "accum_nav": 3.71,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "017536",
@@ -109756,8 +109792,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0818,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3148,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "017623",
@@ -109765,8 +109801,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0129,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3059,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "017624",
@@ -109922,6 +109958,24 @@
       "source": "eastmoney:lsjz-repair"
     },
     {
+      "code": "017642",
+      "name": "摩根标普500指数(QDII)美钞",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2436,
+      "accum_nav": 0.2436,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
+      "code": "017643",
+      "name": "摩根标普500指数(QDII)美汇",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.2436,
+      "accum_nav": 0.2436,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
       "code": "017644",
       "name": "博道中证1000指数增强A",
       "type": "指数型-股票",
@@ -110006,7 +110060,7 @@
       "code": "017653",
       "name": "创金合信全球芯片产业股票发起(QDII)A",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-02",
+      "nav_date": "2026-12-01",
       "unit_nav": 1.766,
       "accum_nav": 1.766,
       "source": "eastmoney:lsjz-repair"
@@ -110287,8 +110341,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0658,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0658,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "017705",
@@ -111941,18 +111995,18 @@
       "code": "017971",
       "name": "摩根海外稳健配置混合(QDII-FOF)美元现汇",
       "type": "QDII-FOF",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.1568,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.1567,
+      "accum_nav": 0.1567,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "017972",
       "name": "摩根海外稳健配置混合(QDII-FOF)美元现钞",
       "type": "QDII-FOF",
-      "nav_date": "2026-11-30",
-      "unit_nav": 0.1568,
-      "accum_nav": null,
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.1567,
+      "accum_nav": 0.1567,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -114857,19 +114911,19 @@
       "code": "018432",
       "name": "嘉实恒生医疗保健ETF发起联接(QDII)A",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9334,
-      "accum_nav": 0.9334,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9329,
+      "accum_nav": 0.9329,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "018433",
       "name": "嘉实恒生医疗保健ETF发起联接(QDII)C",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9314,
-      "accum_nav": 0.9314,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9309,
+      "accum_nav": 0.9309,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "018434",
@@ -117577,8 +117631,8 @@
       "type": "债券型-利率债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0296,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1056,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "018830",
@@ -118799,19 +118853,19 @@
       "code": "019015",
       "name": "中欧国企红利混合A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.1757,
-      "accum_nav": 1.22,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1695,
+      "accum_nav": 1.2138,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "019016",
       "name": "中欧国企红利混合C",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.1534,
-      "accum_nav": 1.1974,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1473,
+      "accum_nav": 1.1913,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "019017",
@@ -121382,19 +121436,19 @@
       "code": "019357",
       "name": "大成兴远启航混合A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.987,
-      "accum_nav": 0.987,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9846,
+      "accum_nav": 0.9846,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "019358",
       "name": "大成兴远启航混合C",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9768,
-      "accum_nav": 0.9768,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9745,
+      "accum_nav": 0.9745,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "019359",
@@ -123202,8 +123256,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8743,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8743,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "019588",
@@ -123211,8 +123265,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8646,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8646,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "019589",
@@ -126685,8 +126739,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 2.0911,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.0911,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020107",
@@ -126694,8 +126748,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.5357,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.5357,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020108",
@@ -127891,8 +127945,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1244,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1244,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020262",
@@ -128107,8 +128161,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.193,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.215,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020287",
@@ -128170,8 +128224,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.901,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.901,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020294",
@@ -128179,8 +128233,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.888,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.888,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020295",
@@ -128863,8 +128917,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0881,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0881,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020388",
@@ -128872,8 +128926,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0819,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0819,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020390",
@@ -129608,10 +129662,10 @@
       "code": "020478",
       "name": "中欧中证芯片产业指数发起A",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 2.5423,
-      "accum_nav": 2.5423,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 2.5961,
+      "accum_nav": 2.5961,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020481",
@@ -129635,10 +129689,10 @@
       "code": "020483",
       "name": "中欧中证芯片产业指数发起C",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 2.5246,
-      "accum_nav": 2.5246,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 2.578,
+      "accum_nav": 2.578,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020484",
@@ -130168,8 +130222,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0344,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0694,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020553",
@@ -131210,19 +131264,19 @@
       "code": "020676",
       "name": "大成元辰招利债券A",
       "type": "债券型-混合二级",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.1073,
-      "accum_nav": 1.1073,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1062,
+      "accum_nav": 1.1062,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020677",
       "name": "大成元辰招利债券C",
       "type": "债券型-混合二级",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.0986,
-      "accum_nav": 1.0986,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0974,
+      "accum_nav": 1.0974,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020678",
@@ -131482,8 +131536,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0819,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1929,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020710",
@@ -131491,8 +131545,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.049,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.1749,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020711",
@@ -131500,8 +131554,8 @@
       "type": "债券型-利率债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0899,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1357,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020712",
@@ -131644,8 +131698,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0746,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0746,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020728",
@@ -131653,8 +131707,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.069,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.069,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020729",
@@ -132157,8 +132211,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1652,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2402,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020802",
@@ -132166,8 +132220,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1539,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2289,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "020803",
@@ -134173,8 +134227,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0524,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0874,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021050",
@@ -135226,8 +135280,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 2.6145,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.6145,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021181",
@@ -135964,8 +136018,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 2.4914,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.4914,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021266",
@@ -136684,8 +136738,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0628,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0628,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021351",
@@ -136693,8 +136747,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0574,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0574,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021352",
@@ -136792,8 +136846,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.316,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.316,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021364",
@@ -136918,8 +136972,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8498,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8498,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021378",
@@ -136927,8 +136981,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8291,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8291,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021379",
@@ -137179,8 +137233,8 @@
       "type": "债券型-利率债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1521,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1671,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021409",
@@ -137296,8 +137350,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0475,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0475,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021424",
@@ -137422,8 +137476,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1366,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1426,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021439",
@@ -138295,8 +138349,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0773,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0773,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021555",
@@ -138304,8 +138358,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0699,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0699,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021556",
@@ -139672,8 +139726,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1941,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1941,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021729",
@@ -139825,8 +139879,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.3963,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3963,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021752",
@@ -139877,19 +139931,19 @@
       "code": "021757",
       "name": "中欧沪深300指数量化增强A",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.181,
-      "accum_nav": 1.181,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1824,
+      "accum_nav": 1.1824,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021758",
       "name": "中欧沪深300指数量化增强C",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.1717,
-      "accum_nav": 1.1717,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1731,
+      "accum_nav": 1.1731,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021759",
@@ -140401,8 +140455,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0614,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0614,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021822",
@@ -140842,8 +140896,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.053,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.053,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021873",
@@ -140975,10 +141029,10 @@
       "code": "021887",
       "name": "嘉实中证500ETF联接I",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.501,
-      "accum_nav": 1.501,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.5172,
+      "accum_nav": 1.5172,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021888",
@@ -141040,8 +141094,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 2.059,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.059,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021895",
@@ -141101,10 +141155,10 @@
       "code": "021902",
       "name": "广发主题领先混合C",
       "type": "混合型-灵活",
-      "nav_date": "2026-12-01",
-      "unit_nav": 2.2165,
-      "accum_nav": 2.2165,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 2.2091,
+      "accum_nav": 2.2091,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021903",
@@ -141319,8 +141373,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0323,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0853,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021932",
@@ -141328,8 +141382,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0273,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0803,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "021933",
@@ -142165,8 +142219,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0623,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0623,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "022034",
@@ -145675,8 +145729,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0977,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0977,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "022461",
@@ -148024,8 +148078,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6206,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6206,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "022755",
@@ -148033,8 +148087,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6081,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6081,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "022756",
@@ -148186,8 +148240,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0441,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0441,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "022773",
@@ -149336,10 +149390,10 @@
       "code": "022915",
       "name": "嘉实中证500ETF联接Y",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.9523,
-      "accum_nav": 1.9523,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.9733,
+      "accum_nav": 1.9733,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "022916",
@@ -149455,8 +149509,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.69,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.69,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "022929",
@@ -151138,8 +151192,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1024,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1024,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023149",
@@ -151147,8 +151201,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0983,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0983,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023153",
@@ -151660,8 +151714,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1303,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1303,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023230",
@@ -152992,8 +153046,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0699,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1301,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023390",
@@ -154504,8 +154558,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1985,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1985,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023565",
@@ -155107,8 +155161,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0442,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0442,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023637",
@@ -155116,8 +155170,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0439,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0439,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023638",
@@ -155836,8 +155890,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.3537,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3537,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023730",
@@ -156493,8 +156547,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0224,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0224,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023812",
@@ -156502,8 +156556,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0172,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0172,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023813",
@@ -156538,8 +156592,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1075,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1075,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023818",
@@ -156889,8 +156943,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1163,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1163,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023866",
@@ -156898,8 +156952,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1127,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1127,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023867",
@@ -157247,19 +157301,19 @@
       "code": "023905",
       "name": "中欧上证科创板综合指数A",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9362,
-      "accum_nav": 0.9362,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9569,
+      "accum_nav": 0.9569,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023906",
       "name": "中欧上证科创板综合指数C",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9334,
-      "accum_nav": 0.9334,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9539,
+      "accum_nav": 0.9539,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023907",
@@ -157715,10 +157769,10 @@
       "code": "023966",
       "name": "大成元辰招利债券D",
       "type": "债券型-混合二级",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.1067,
-      "accum_nav": 1.1067,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1056,
+      "accum_nav": 1.1056,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023967",
@@ -157978,8 +158032,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.3252,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3252,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "023999",
@@ -158255,19 +158309,19 @@
       "code": "024044",
       "name": "东方红港股通价值优选混合发起A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.8051,
-      "accum_nav": 0.8051,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.7944,
+      "accum_nav": 0.7944,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024045",
       "name": "东方红港股通价值优选混合发起C",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.7993,
-      "accum_nav": 0.7993,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.7887,
+      "accum_nav": 0.7887,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024046",
@@ -158581,8 +158635,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.953,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.953,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024086",
@@ -158590,8 +158644,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9509,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9509,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024087",
@@ -158858,19 +158912,19 @@
       "code": "024117",
       "name": "中欧国证自由现金流指数A",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9443,
-      "accum_nav": 1.0353,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.939,
+      "accum_nav": 1.03,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024118",
       "name": "中欧国证自由现金流指数C",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9424,
-      "accum_nav": 1.0319,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9371,
+      "accum_nav": 1.0266,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024120",
@@ -160264,8 +160318,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0341,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0341,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024289",
@@ -160273,8 +160327,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0313,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0313,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024290",
@@ -160408,8 +160462,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0333,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0333,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024307",
@@ -160417,8 +160471,8 @@
       "type": "债券型-中短债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0309,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0309,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024308",
@@ -160570,8 +160624,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8523,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8523,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024330",
@@ -161641,8 +161695,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.3871,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.3871,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024451",
@@ -162487,8 +162541,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0183,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0473,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024566",
@@ -162496,8 +162550,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9125,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9125,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024567",
@@ -162505,8 +162559,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.91,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.91,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024570",
@@ -162721,8 +162775,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7286,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7286,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024599",
@@ -162730,8 +162784,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.736,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.736,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024600",
@@ -162802,8 +162856,8 @@
       "type": "指数型-固收",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1288,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1288,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024608",
@@ -163774,8 +163828,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0407,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0407,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024722",
@@ -163783,8 +163837,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.044,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.044,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024723",
@@ -163837,8 +163891,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9358,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9358,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024730",
@@ -163846,8 +163900,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9295,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9295,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024731",
@@ -164413,8 +164467,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2731,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2731,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024797",
@@ -164422,8 +164476,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2654,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2654,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024800",
@@ -165394,8 +165448,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7707,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7707,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024920",
@@ -165509,28 +165563,28 @@
       "code": "024933",
       "name": "华夏臻选回报混合A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.8129,
-      "accum_nav": 0.8129,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.8105,
+      "accum_nav": 0.8105,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024934",
       "name": "华夏臻选回报混合B",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.8129,
-      "accum_nav": 0.8129,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.8105,
+      "accum_nav": 0.8105,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024935",
       "name": "华夏臻选回报混合C",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.7802,
-      "accum_nav": 0.7802,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.7779,
+      "accum_nav": 0.7779,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024936",
@@ -165655,8 +165709,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9887,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9887,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024950",
@@ -165682,8 +165736,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9488,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9488,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024953",
@@ -165898,8 +165952,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0062,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0062,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "024979",
@@ -167293,8 +167347,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8427,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8427,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025165",
@@ -167905,8 +167959,8 @@
       "type": "债券型-长债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0379,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0379,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025240",
@@ -169849,8 +169903,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0654,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0654,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025498",
@@ -169858,8 +169912,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0617,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0617,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025499",
@@ -169937,19 +169991,19 @@
       "code": "025507",
       "name": "华夏中证港股通医疗主题ETF发起式联接A",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.807,
-      "accum_nav": 0.807,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.8045,
+      "accum_nav": 0.8045,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025508",
       "name": "华夏中证港股通医疗主题ETF发起式联接C",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.8051,
-      "accum_nav": 0.8051,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.8025,
+      "accum_nav": 0.8025,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025509",
@@ -171109,8 +171163,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1237,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1237,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025685",
@@ -171262,8 +171316,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 3.883,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 3.883,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025702",
@@ -172153,8 +172207,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9159,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9159,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025825",
@@ -172162,8 +172216,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9109,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9109,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "025828",
@@ -172376,9 +172430,9 @@
       "code": "025853",
       "name": "富国港股精选混合(QDII)美元现汇",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.1168,
-      "accum_nav": 0.1168,
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.1161,
+      "accum_nav": 0.1161,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -173962,8 +174016,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9395,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9395,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026068",
@@ -173989,8 +174043,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7023,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7023,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026071",
@@ -173998,8 +174052,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.699,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.699,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026072",
@@ -174187,8 +174241,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9391,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9391,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026094",
@@ -174196,8 +174250,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9354,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9354,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026095",
@@ -174205,8 +174259,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7417,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7417,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026096",
@@ -174214,8 +174268,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7397,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7397,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026097",
@@ -174898,8 +174952,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8247,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8247,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026196",
@@ -174907,8 +174961,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8211,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8211,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026197",
@@ -174916,8 +174970,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9626,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9626,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026198",
@@ -176176,8 +176230,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9122,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9122,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026361",
@@ -176806,8 +176860,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6842,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6842,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026446",
@@ -177530,6 +177584,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "026534",
+      "name": "兴业恒生科技指数(QDII)A",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.7252,
+      "accum_nav": 0.7252,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
+      "code": "026535",
+      "name": "兴业恒生科技指数(QDII)C",
+      "type": "指数型-海外股票",
+      "nav_date": "2026-12-01",
+      "unit_nav": 0.7241,
+      "accum_nav": 0.7241,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
       "code": "026538",
       "name": "融通科技臻选混合发起式A",
       "type": "混合型-偏股",
@@ -178228,8 +178300,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6127,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6127,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026647",
@@ -178237,8 +178309,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6117,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6117,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026648",
@@ -178255,8 +178327,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7653,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7653,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026654",
@@ -178570,8 +178642,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9023,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9023,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026695",
@@ -179407,8 +179479,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8287,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8287,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026808",
@@ -179416,8 +179488,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8263,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8263,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026811",
@@ -179578,8 +179650,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.259,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.259,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026834",
@@ -179713,8 +179785,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8579,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8579,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026850",
@@ -179830,8 +179902,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9656,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9656,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026863",
@@ -179839,8 +179911,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9643,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9643,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026864",
@@ -179893,8 +179965,8 @@
       "type": "债券型-信用债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1046,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1046,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026870",
@@ -180703,8 +180775,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6381,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6381,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026975",
@@ -180712,8 +180784,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6374,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6374,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026976",
@@ -180746,19 +180818,19 @@
       "code": "026980",
       "name": "东方红卓远甄选6个月持有混合A",
       "type": "混合型-偏债",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.0106,
-      "accum_nav": 1.0106,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0102,
+      "accum_nav": 1.0102,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026981",
       "name": "东方红卓远甄选6个月持有混合C",
       "type": "混合型-偏债",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.0091,
-      "accum_nav": 1.0091,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0086,
+      "accum_nav": 1.0086,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026984",
@@ -180883,8 +180955,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0936,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0936,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026998",
@@ -180892,8 +180964,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 1.091,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.091,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "026999",
@@ -181144,8 +181216,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9836,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9836,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027029",
@@ -181153,8 +181225,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9826,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9826,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027030",
@@ -181387,8 +181459,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8265,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8265,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027056",
@@ -181396,8 +181468,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8258,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8258,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027057",
@@ -181540,8 +181612,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0001,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0001,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027077",
@@ -181549,8 +181621,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9988,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9988,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027078",
@@ -181801,8 +181873,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6448,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6448,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027116",
@@ -181810,8 +181882,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.6432,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.6432,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027117",
@@ -182017,8 +182089,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9002,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9002,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027145",
@@ -182458,8 +182530,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8357,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8357,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027204",
@@ -182467,8 +182539,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8346,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8346,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027205",
@@ -182530,8 +182602,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9954,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9954,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027214",
@@ -182539,8 +182611,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9949,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9949,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027215",
@@ -182908,8 +182980,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1169,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1389,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027262",
@@ -182917,8 +182989,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 2.8689,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.8689,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027263",
@@ -183151,8 +183223,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9406,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9406,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027292",
@@ -183664,8 +183736,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027355",
@@ -183835,8 +183907,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9609,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9609,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027374",
@@ -183844,8 +183916,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9602,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9602,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027375",
@@ -184726,8 +184798,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9563,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9563,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027491",
@@ -184735,8 +184807,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9546,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9546,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027492",
@@ -184996,8 +185068,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7622,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7622,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027533",
@@ -185005,8 +185077,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7616,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7616,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027534",
@@ -185293,8 +185365,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9129,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9129,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027583",
@@ -185302,8 +185374,8 @@
       "type": "混合型-偏股",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9115,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9115,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027586",
@@ -185500,8 +185572,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7561,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7561,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027608",
@@ -185554,8 +185626,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0072,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0072,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027620",
@@ -185723,19 +185795,19 @@
       "code": "027640",
       "name": "摩根恒利稳健三个月持有期混合(ETF-FOF)A",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.981,
-      "accum_nav": 0.981,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9814,
+      "accum_nav": 0.9814,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027641",
       "name": "摩根恒利稳健三个月持有期混合(ETF-FOF)C",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9797,
-      "accum_nav": 0.9797,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9801,
+      "accum_nav": 0.9801,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027642",
@@ -185958,8 +186030,8 @@
       "name": "交银信用添利债券(LOF)C",
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
-      "unit_nav": 1.0,
-      "accum_nav": 1.0,
+      "unit_nav": 1.1744,
+      "accum_nav": 1.1744,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -187156,8 +187228,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9444,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9444,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027847",
@@ -187165,8 +187237,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9439,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9439,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027848",
@@ -187264,8 +187336,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7917,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7917,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027859",
@@ -187273,8 +187345,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7912,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7912,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027860",
@@ -187282,8 +187354,8 @@
       "type": "混合型-偏债",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0026,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0026,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027861",
@@ -187615,8 +187687,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.024,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.024,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027931",
@@ -187624,8 +187696,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0231,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0231,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027933",
@@ -187741,8 +187813,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0057,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0057,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027953",
@@ -187750,8 +187822,8 @@
       "type": "债券型-混合一级",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0052,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0052,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027954",
@@ -188522,19 +188594,19 @@
       "code": "028313",
       "name": "中欧安和180天持有债券A",
       "type": "债券型-混合二级",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9917,
-      "accum_nav": 0.9917,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9922,
+      "accum_nav": 0.9922,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028314",
       "name": "中欧安和180天持有债券C",
       "type": "债券型-混合二级",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.991,
-      "accum_nav": 0.991,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9915,
+      "accum_nav": 0.9915,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028319",
@@ -188749,8 +188821,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9641,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9641,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028369",
@@ -188758,8 +188830,8 @@
       "type": "混合型-灵活",
       "nav_date": "2026-12-02",
       "unit_nav": 1.4226,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.4226,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028370",
@@ -189185,6 +189257,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "028451",
+      "name": "东方红嘉臻均衡混合发起A",
+      "type": "混合型-偏股",
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9962,
+      "accum_nav": 0.9962,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "028452",
+      "name": "东方红嘉臻均衡混合发起C",
+      "type": "混合型-偏股",
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9961,
+      "accum_nav": 0.9961,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "028457",
       "name": "长盛聚益债券C",
       "type": "债券型-混合二级",
@@ -189559,8 +189649,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0214,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0214,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028578",
@@ -189568,8 +189658,8 @@
       "type": "股票型",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0207,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0207,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028579",
@@ -190000,8 +190090,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.7411,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.7411,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028672",
@@ -190657,8 +190747,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9905,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9905,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028836",
@@ -191062,8 +191152,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0001,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0001,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028942",
@@ -191080,8 +191170,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9016,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9016,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028944",
@@ -191089,8 +191179,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9013,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9013,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028960",
@@ -191206,8 +191296,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0657,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0657,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028986",
@@ -191305,8 +191395,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9957,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9957,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "029013",
@@ -191314,8 +191404,8 @@
       "type": "债券型-混合二级",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9953,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9953,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "029014",
@@ -191738,6 +191828,24 @@
       "nav_date": "2026-12-02",
       "unit_nav": 1.0011,
       "accum_nav": 1.0011,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "029224",
+      "name": "摩根安悦回报债券A",
+      "type": "债券型-混合二级",
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9988,
+      "accum_nav": 0.9988,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "029225",
+      "name": "摩根安悦回报债券C",
+      "type": "债券型-混合二级",
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9986,
+      "accum_nav": 0.9986,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -192205,8 +192313,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9698,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9698,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "029425",
@@ -192214,8 +192322,8 @@
       "type": "指数型-股票",
       "nav_date": "2026-12-02",
       "unit_nav": 0.9696,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.9696,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "029432",
@@ -192338,19 +192446,19 @@
       "code": "029584",
       "name": "大成国证机器人产业ETF发起式联接A",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9834,
-      "accum_nav": 0.9834,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.9932,
+      "accum_nav": 0.9932,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "029585",
       "name": "大成国证机器人产业ETF发起式联接C",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 0.9832,
-      "accum_nav": 0.9832,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 0.993,
+      "accum_nav": 0.993,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "029610",
@@ -192691,8 +192799,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 0.603,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.603,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030011",
@@ -192709,8 +192817,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 0.8498,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 0.8498,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030013",
@@ -193195,8 +193303,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.2731,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.2731,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030209",
@@ -193510,8 +193618,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 2.5106,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 2.5106,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030303",
@@ -193580,10 +193688,10 @@
       "code": "030327",
       "name": "中欧沪深300指数量化增强T",
       "type": "",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.181,
-      "accum_nav": 1.181,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.1824,
+      "accum_nav": 1.1824,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030328",
@@ -193726,8 +193834,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1021,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1021,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030362",
@@ -193897,8 +194005,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.8501,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.8501,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030396",
@@ -193915,8 +194023,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0571,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0571,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030399",
@@ -194187,6 +194295,15 @@
       "unit_nav": 1.4062,
       "accum_nav": 1.4062,
       "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "030477",
+      "name": "摩根亚太优势混合(QDII)T",
+      "type": "",
+      "nav_date": "2026-12-01",
+      "unit_nav": 1.1549,
+      "accum_nav": 1.1549,
+      "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "030479",
@@ -194804,10 +194921,10 @@
       "code": "030657",
       "name": "广发主题领先混合T",
       "type": "",
-      "nav_date": "2026-12-01",
-      "unit_nav": 2.2318,
-      "accum_nav": 2.2318,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 2.2244,
+      "accum_nav": 2.2244,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030661",
@@ -195931,8 +196048,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1022,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1022,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "030999",
@@ -196129,8 +196246,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.6398,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.6398,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "031041",
@@ -196507,8 +196624,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.0333,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.0333,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "031124",
@@ -196579,8 +196696,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.667,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.667,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "031139",
@@ -196714,8 +196831,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1368,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1368,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "031171",
@@ -197191,8 +197308,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.263,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.263,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "031277",
@@ -198973,8 +199090,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.1906,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.1906,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "031712",
@@ -199459,8 +199576,8 @@
       "type": "",
       "nav_date": "2026-12-02",
       "unit_nav": 1.599,
-      "accum_nav": null,
-      "source": "eastmoney:lsjz-repair"
+      "accum_nav": 1.599,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "031857",
@@ -199820,6 +199937,15 @@
       "nav_date": "2026-12-02",
       "unit_nav": 1.2383,
       "accum_nav": 1.2383,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "031989",
+      "name": "摩根上证科创板新一代信息技术ETF联接T",
+      "type": "",
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.0195,
+      "accum_nav": 1.0195,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -201365,10 +201491,10 @@
       "code": "070039",
       "name": "嘉实中证500ETF联接C",
       "type": "指数型-股票",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.4919,
-      "accum_nav": 1.4919,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.5079,
+      "accum_nav": 1.5079,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "070099",
@@ -206189,10 +206315,10 @@
       "code": "169103",
       "name": "东方红睿轩三年持有混合",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 2.3951,
-      "accum_nav": 2.7331,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 2.3985,
+      "accum_nav": 2.7365,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "169104",
@@ -215198,10 +215324,10 @@
       "code": "910021",
       "name": "东方红启华三年持有混合A",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-01",
-      "unit_nav": 4.5283,
-      "accum_nav": 5.2253,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-02",
+      "unit_nav": 4.5326,
+      "accum_nav": 5.2296,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "910022",
