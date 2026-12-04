@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:51:12+08:00",
+  "generated_at": "2026-12-04T16:41:00+08:00",
   "query_mode": "configured",
   "request_id": null,
   "fund_count": 51,
@@ -11,15 +11,15 @@
     {
       "code": "000218",
       "name": "国泰黄金ETF联接A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 2.7872,
+      "nav_date": "2026-12-03",
+      "unit_nav": 2.8312,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.7872
+        2.8312
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:49:59+08:00",
+      "checked_at": "2026-12-04T16:40:33+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -28,16 +28,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 2.7872,
+          "nav_date": "2026-12-03",
+          "unit_nav": 2.8312,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -48,15 +48,15 @@
     {
       "code": "000311",
       "name": "景顺长城沪深300指数增强A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 2.508,
+      "nav_date": "2026-12-03",
+      "unit_nav": 2.502,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.508
+        2.502
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:16+08:00",
+      "checked_at": "2026-12-04T16:40:37+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -65,16 +65,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:14+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 2.508,
+          "nav_date": "2026-12-03",
+          "unit_nav": 2.502,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:14+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -93,8 +93,8 @@
         5.843
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:38+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:41:00+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -102,7 +102,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 5.843,
@@ -111,7 +111,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -130,8 +130,8 @@
         4.7518
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:11+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:36+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -139,7 +139,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:10+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 4.7518,
@@ -148,7 +148,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:10+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -167,8 +167,8 @@
         1.3742
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:42+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:45+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -176,7 +176,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:37+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.3742,
@@ -185,7 +185,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:37+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -204,8 +204,8 @@
         1.0537
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:35+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:44+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -213,7 +213,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:34+08:00",
+          "checked_at": "2026-12-04T16:40:42+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 1.0537,
@@ -222,7 +222,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:34+08:00",
+          "checked_at": "2026-12-04T16:40:42+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -233,15 +233,15 @@
     {
       "code": "005051",
       "name": "摩根标普港股通低波红利指数A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.245,
+      "nav_date": "2026-12-03",
+      "unit_nav": 1.2418,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.245
+        1.2418
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:00+08:00",
+      "checked_at": "2026-12-04T16:40:34+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -250,16 +250,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.245,
+          "nav_date": "2026-12-03",
+          "unit_nav": 1.2418,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -270,15 +270,15 @@
     {
       "code": "005613",
       "name": "摩根富时发达市场REITs指数(QDII)人民币A",
-      "nav_date": "2026-12-01",
-      "unit_nav": 1.4787,
+      "nav_date": "2026-12-02",
+      "unit_nav": 1.485,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.4787
+        1.485
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:21+08:00",
+      "checked_at": "2026-12-04T16:40:34+08:00",
       "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -287,16 +287,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:59+08:00",
+          "checked_at": "2026-12-04T16:40:33+08:00",
           "status": "ok",
-          "nav_date": "2026-12-01",
-          "unit_nav": 1.4787,
+          "nav_date": "2026-12-02",
+          "unit_nav": 1.485,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:59+08:00",
+          "checked_at": "2026-12-04T16:40:33+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -307,15 +307,15 @@
     {
       "code": "006594",
       "name": "博道中证500增强C",
-      "nav_date": "2026-12-02",
-      "unit_nav": 2.1899,
+      "nav_date": "2026-12-03",
+      "unit_nav": 2.1975,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.1899
+        2.1975
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:19+08:00",
+      "checked_at": "2026-12-04T16:40:46+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -324,16 +324,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:16+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 2.1899,
+          "nav_date": "2026-12-03",
+          "unit_nav": 2.1975,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:16+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -344,7 +344,7 @@
     {
       "code": "007721",
       "name": "天弘标普500发起(QDII-FOF)A",
-      "nav_date": "2026-12-01",
+      "nav_date": "2026-12-02",
       "unit_nav": 2.1624,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
@@ -352,7 +352,7 @@
         2.1624
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:39+08:00",
+      "checked_at": "2026-12-04T16:40:38+08:00",
       "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -361,16 +361,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:17+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "ok",
-          "nav_date": "2026-12-01",
+          "nav_date": "2026-12-02",
           "unit_nav": 2.1624,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:17+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -381,7 +381,7 @@
     {
       "code": "007722",
       "name": "天弘标普500发起(QDII-FOF)C",
-      "nav_date": "2026-12-01",
+      "nav_date": "2026-12-02",
       "unit_nav": 2.121,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
@@ -389,7 +389,7 @@
         2.121
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:32+08:00",
+      "checked_at": "2026-12-04T16:40:42+08:00",
       "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -398,16 +398,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:31+08:00",
+          "checked_at": "2026-12-04T16:40:41+08:00",
           "status": "ok",
-          "nav_date": "2026-12-01",
+          "nav_date": "2026-12-02",
           "unit_nav": 2.121,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:31+08:00",
+          "checked_at": "2026-12-04T16:40:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -418,15 +418,15 @@
     {
       "code": "007751",
       "name": "景顺长城沪港深红利成长低波指数A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.2331,
+      "nav_date": "2026-12-03",
+      "unit_nav": 1.2311,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.2331
+        1.2311
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:44+08:00",
+      "checked_at": "2026-12-04T16:40:44+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -435,16 +435,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:36+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.2331,
+          "nav_date": "2026-12-03",
+          "unit_nav": 1.2311,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:36+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -455,15 +455,15 @@
     {
       "code": "008163",
       "name": "南方标普红利低波50ETF联接A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.1188,
+      "nav_date": "2026-12-03",
+      "unit_nav": 1.1179,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.1188
+        1.1179
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:02+08:00",
+      "checked_at": "2026-12-04T16:40:34+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -472,16 +472,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:59+08:00",
+          "checked_at": "2026-12-04T16:40:33+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.1188,
+          "nav_date": "2026-12-03",
+          "unit_nav": 1.1179,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:59+08:00",
+          "checked_at": "2026-12-04T16:40:33+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -500,8 +500,8 @@
         1.3421
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:02+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:33+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -509,7 +509,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 1.3421,
@@ -518,7 +518,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -529,15 +529,15 @@
     {
       "code": "010771",
       "name": "天弘国证消费100指数增强发起A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 0.8802,
+      "nav_date": "2026-12-03",
+      "unit_nav": 0.8731,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.8802
+        0.8731
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:31+08:00",
+      "checked_at": "2026-12-04T16:40:35+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -546,16 +546,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:03+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 0.8802,
+          "nav_date": "2026-12-03",
+          "unit_nav": 0.8731,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:03+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -574,8 +574,8 @@
         0.5589
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:07+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:35+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -583,7 +583,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:03+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 0.5589,
@@ -592,7 +592,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:03+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -603,15 +603,15 @@
     {
       "code": "013308",
       "name": "易方达恒生科技ETF联接(QDII)A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 0.8469,
+      "nav_date": "2026-12-03",
+      "unit_nav": 0.8417,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.8469
+        0.8417
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:17+08:00",
+      "checked_at": "2026-12-04T16:40:34+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -620,16 +620,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:02+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 0.8469,
+          "nav_date": "2026-12-03",
+          "unit_nav": 0.8417,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:02+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -648,8 +648,8 @@
         2.11
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:14+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:43+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -657,7 +657,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:12+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 2.11,
@@ -666,7 +666,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:12+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -685,8 +685,8 @@
         2.0121
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:30+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:41+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -694,7 +694,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:30+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 2.0121,
@@ -703,7 +703,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:30+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -722,8 +722,8 @@
         2.4811
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:28+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -731,7 +731,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:25+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 2.4811,
@@ -740,7 +740,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:25+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -759,8 +759,8 @@
         1.074
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:39+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:44+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -768,7 +768,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:38+08:00",
+          "checked_at": "2026-12-04T16:40:44+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 1.074,
@@ -777,7 +777,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:38+08:00",
+          "checked_at": "2026-12-04T16:40:44+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -788,15 +788,15 @@
     {
       "code": "017436",
       "name": "华宝纳斯达克精选股票发起式(QDII)A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 2.0032,
+      "nav_date": "2026-12-03",
+      "unit_nav": 2.0294,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.0032
+        2.0294
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:03+08:00",
+      "checked_at": "2026-12-04T16:40:35+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -805,16 +805,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:02+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 2.0032,
+          "nav_date": "2026-12-03",
+          "unit_nav": 2.0294,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:02+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -825,15 +825,15 @@
     {
       "code": "017437",
       "name": "华宝纳斯达克精选股票发起式(QDII)C",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.975,
+      "nav_date": "2026-12-03",
+      "unit_nav": 2.0009,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.975
+        2.0009
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:19+08:00",
+      "checked_at": "2026-12-04T16:40:38+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -842,16 +842,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:19+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.975,
+          "nav_date": "2026-12-03",
+          "unit_nav": 2.0009,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:19+08:00",
+          "checked_at": "2026-12-04T16:40:36+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -870,8 +870,8 @@
         1.6333
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:22+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -879,7 +879,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:22+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.6333,
@@ -888,7 +888,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:22+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -899,15 +899,15 @@
     {
       "code": "017644",
       "name": "博道中证1000指数增强A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.5363,
+      "nav_date": "2026-12-03",
+      "unit_nav": 1.5453,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.5363
+        1.5453
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:02+08:00",
+      "checked_at": "2026-12-04T16:40:34+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -916,16 +916,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:00+08:00",
+          "checked_at": "2026-12-04T16:40:33+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.5363,
+          "nav_date": "2026-12-03",
+          "unit_nav": 1.5453,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:00+08:00",
+          "checked_at": "2026-12-04T16:40:33+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -944,8 +944,8 @@
         0.7446
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:03+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:35+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -953,7 +953,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:02+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 0.7446,
@@ -962,7 +962,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:02+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -981,8 +981,8 @@
         1.876
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:29+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:41+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -990,7 +990,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:28+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.876,
@@ -999,7 +999,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:28+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1018,8 +1018,8 @@
         1.8593
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:31+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:41+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1027,7 +1027,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:29+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.8593,
@@ -1036,7 +1036,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:29+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1047,15 +1047,15 @@
     {
       "code": "018099",
       "name": "方正富邦中证保险C",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.082,
+      "nav_date": "2026-12-03",
+      "unit_nav": 1.078,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.082
+        1.078
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:36+08:00",
+      "checked_at": "2026-12-04T16:40:43+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1064,16 +1064,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:35+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.082,
+          "nav_date": "2026-12-03",
+          "unit_nav": 1.078,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:35+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1092,8 +1092,8 @@
         2.4626
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:36+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1101,7 +1101,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:25+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 2.4626,
@@ -1110,7 +1110,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:25+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1129,8 +1129,8 @@
         1.6176
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:23+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1138,7 +1138,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:22+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.6176,
@@ -1147,7 +1147,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:22+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1158,15 +1158,15 @@
     {
       "code": "019260",
       "name": "富国恒生红利ETF联接A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.192,
+      "nav_date": "2026-12-03",
+      "unit_nav": 1.1881,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.192
+        1.1881
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:41+08:00",
+      "checked_at": "2026-12-04T16:40:43+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1175,16 +1175,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:32+08:00",
+          "checked_at": "2026-12-04T16:40:42+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.192,
+          "nav_date": "2026-12-03",
+          "unit_nav": 1.1881,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:32+08:00",
+          "checked_at": "2026-12-04T16:40:42+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1203,8 +1203,8 @@
         1.558
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:23+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1212,7 +1212,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:22+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.558,
@@ -1221,7 +1221,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:22+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1240,8 +1240,8 @@
         1.5471
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:24+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1249,7 +1249,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:23+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.5471,
@@ -1258,7 +1258,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:23+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1277,8 +1277,8 @@
         1.524
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:25+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1286,7 +1286,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:24+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.524,
@@ -1295,7 +1295,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:24+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1314,8 +1314,8 @@
         1.3747
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:25+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1323,7 +1323,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:24+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.3747,
@@ -1332,7 +1332,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:24+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1351,8 +1351,8 @@
         1.3643
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:27+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1360,7 +1360,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:24+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.3643,
@@ -1369,7 +1369,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:24+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1388,8 +1388,8 @@
         1.1176
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:10+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:36+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1397,7 +1397,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:09+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 1.1176,
@@ -1406,7 +1406,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:09+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1425,8 +1425,8 @@
         1.1209
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:12+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:36+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1434,7 +1434,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:11+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 1.1209,
@@ -1443,7 +1443,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:11+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1462,8 +1462,8 @@
         1.0998
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:37+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:44+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1471,7 +1471,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:36+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 1.0998,
@@ -1480,7 +1480,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:36+08:00",
+          "checked_at": "2026-12-04T16:40:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1499,8 +1499,8 @@
         2.1203
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:34+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:42+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1508,7 +1508,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:31+08:00",
+          "checked_at": "2026-12-04T16:40:41+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 2.1203,
@@ -1517,7 +1517,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:31+08:00",
+          "checked_at": "2026-12-04T16:40:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1536,8 +1536,8 @@
         1.8553
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:31+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:42+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1545,7 +1545,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:30+08:00",
+          "checked_at": "2026-12-04T16:40:41+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 1.8553,
@@ -1554,7 +1554,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:30+08:00",
+          "checked_at": "2026-12-04T16:40:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1573,8 +1573,8 @@
         1.0067
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:22+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:38+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1582,7 +1582,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:19+08:00",
+          "checked_at": "2026-12-04T16:40:37+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 1.0067,
@@ -1591,7 +1591,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:19+08:00",
+          "checked_at": "2026-12-04T16:40:37+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1602,15 +1602,15 @@
     {
       "code": "025958",
       "name": "南方中证全指自由现金流ETF联接A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 0.8765,
+      "nav_date": "2026-12-03",
+      "unit_nav": 0.876,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.8765
+        0.876
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:08+08:00",
+      "checked_at": "2026-12-04T16:40:35+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1619,16 +1619,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:07+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 0.8765,
+          "nav_date": "2026-12-03",
+          "unit_nav": 0.876,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:07+08:00",
+          "checked_at": "2026-12-04T16:40:34+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1647,8 +1647,8 @@
         5.3571
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:30+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1656,7 +1656,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:27+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 5.3571,
@@ -1665,7 +1665,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:27+08:00",
+          "checked_at": "2026-12-04T16:40:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1676,15 +1676,15 @@
     {
       "code": "160213",
       "name": "国泰纳斯达克100指数",
-      "nav_date": "2026-12-01",
-      "unit_nav": 4.117,
+      "nav_date": "2026-12-02",
+      "unit_nav": 4.095,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        4.117
+        4.095
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:24+08:00",
+      "checked_at": "2026-12-04T16:40:39+08:00",
       "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1693,16 +1693,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:23+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "ok",
-          "nav_date": "2026-12-01",
-          "unit_nav": 4.117,
+          "nav_date": "2026-12-02",
+          "unit_nav": 4.095,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:23+08:00",
+          "checked_at": "2026-12-04T16:40:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1721,8 +1721,8 @@
         4.1126
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:51:12+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2026-12-04T16:40:43+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1730,7 +1730,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:31+08:00",
+          "checked_at": "2026-12-04T16:40:42+08:00",
           "status": "ok",
           "nav_date": "2026-12-02",
           "unit_nav": 4.1126,
@@ -1739,7 +1739,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:31+08:00",
+          "checked_at": "2026-12-04T16:40:42+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1750,15 +1750,15 @@
     {
       "code": "162412",
       "name": "华宝医疗ETF联接A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 0.5778,
+      "nav_date": "2026-12-03",
+      "unit_nav": 0.5771,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.5778
+        0.5771
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:24+08:00",
+      "checked_at": "2026-12-04T16:40:33+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1767,16 +1767,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 0.5778,
+          "nav_date": "2026-12-03",
+          "unit_nav": 0.5771,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1787,15 +1787,15 @@
     {
       "code": "167301",
       "name": "方正富邦中证保险A",
-      "nav_date": "2026-12-02",
-      "unit_nav": 1.097,
+      "nav_date": "2026-12-03",
+      "unit_nav": 1.093,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.097
+        1.093
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:49:59+08:00",
+      "checked_at": "2026-12-04T16:40:34+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1804,16 +1804,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "ok",
-          "nav_date": "2026-12-02",
-          "unit_nav": 1.097,
+          "nav_date": "2026-12-03",
+          "unit_nav": 1.093,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:49:58+08:00",
+          "checked_at": "2026-12-04T16:40:31+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1832,8 +1832,8 @@
         2.3685
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:09+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:36+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1841,7 +1841,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:08+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 2.3685,
@@ -1850,7 +1850,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:08+08:00",
+          "checked_at": "2026-12-04T16:40:35+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1869,8 +1869,8 @@
         4.412
       ],
       "error": null,
-      "checked_at": "2026-12-03T20:50:22+08:00",
-      "days_since_nav": 0,
+      "checked_at": "2026-12-04T16:40:38+08:00",
+      "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1878,7 +1878,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:21+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "ok",
           "nav_date": "2026-12-03",
           "unit_nav": 4.412,
@@ -1887,7 +1887,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-03T20:50:21+08:00",
+          "checked_at": "2026-12-04T16:40:38+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
