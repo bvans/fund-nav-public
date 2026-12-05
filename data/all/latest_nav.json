@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T06:46:25+08:00",
+  "generated_at": "2026-12-05T09:04:21+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
-  "fund_count": 24854,
+  "fund_count": 24850,
   "newest_bulk_nav_date": "2026-12-04",
   "funds": [
     {
@@ -113588,9 +113588,9 @@
       "code": "017653",
       "name": "创金合信全球芯片产业股票发起(QDII)A",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-03",
+      "nav_date": "2026-12-04",
       "unit_nav": 1.7946,
-      "accum_nav": 1.7946,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -117515,15 +117515,6 @@
       "nav_date": "2026-12-04",
       "unit_nav": 2.471,
       "accum_nav": 2.471,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "018247",
-      "name": "长盛盛华一年定开债券发起式",
-      "type": "债券型-混合一级",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.0538,
-      "accum_nav": 1.0538,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -128180,33 +128171,6 @@
       "nav_date": "2026-12-04",
       "unit_nav": 1.1982,
       "accum_nav": 1.1982,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "019780",
-      "name": "嘉实创新动力混合发起式A1",
-      "type": "混合型-偏股",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.2535,
-      "accum_nav": 1.2535,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "019781",
-      "name": "嘉实创新动力混合发起式A2",
-      "type": "混合型-偏股",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.2686,
-      "accum_nav": 1.2686,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "019782",
-      "name": "嘉实创新动力混合发起式A3",
-      "type": "混合型-偏股",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.2763,
-      "accum_nav": 1.2763,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -208204,7 +208168,7 @@
     {
       "code": "032391",
       "name": "广发新动力混合T",
-      "type": "",
+      "type": "混合型-偏股",
       "nav_date": "2026-12-04",
       "unit_nav": 1.9526,
       "accum_nav": 1.9526,
@@ -208222,7 +208186,7 @@
     {
       "code": "032393",
       "name": "广发趋势优选灵活配置混合T",
-      "type": "",
+      "type": "混合型-灵活",
       "nav_date": "2026-12-04",
       "unit_nav": 1.6998,
       "accum_nav": 1.6998,
@@ -208231,7 +208195,7 @@
     {
       "code": "032395",
       "name": "广发沪深300指数量化增强T",
-      "type": "",
+      "type": "指数型-股票",
       "nav_date": "2026-12-04",
       "unit_nav": 0.9796,
       "accum_nav": 0.9796,
@@ -208240,7 +208204,7 @@
     {
       "code": "032396",
       "name": "广发资源智选股票发起式T",
-      "type": "",
+      "type": "股票型",
       "nav_date": "2026-12-04",
       "unit_nav": 0.9168,
       "accum_nav": 0.9168,
@@ -208258,7 +208222,7 @@
     {
       "code": "032400",
       "name": "广发产业甄选混合T",
-      "type": "",
+      "type": "混合型-偏股",
       "nav_date": "2026-12-04",
       "unit_nav": 1.2604,
       "accum_nav": 1.2604,
@@ -208267,7 +208231,7 @@
     {
       "code": "032403",
       "name": "广发睿鑫混合T",
-      "type": "",
+      "type": "混合型-偏股",
       "nav_date": "2026-12-04",
       "unit_nav": 0.7401,
       "accum_nav": 0.7401,
@@ -208276,7 +208240,7 @@
     {
       "code": "032404",
       "name": "广发中证全指食品ETF联接T",
-      "type": "",
+      "type": "指数型-股票",
       "nav_date": "2026-12-04",
       "unit_nav": 1.009,
       "accum_nav": 1.009,
@@ -208285,7 +208249,7 @@
     {
       "code": "032405",
       "name": "广发港股通医疗创新精选混合T",
-      "type": "",
+      "type": "混合型-偏股",
       "nav_date": "2026-12-04",
       "unit_nav": 0.8623,
       "accum_nav": 0.8623,
@@ -208294,7 +208258,7 @@
     {
       "code": "032408",
       "name": "广发中证有色金属矿业主题ETF发起式联接T",
-      "type": "",
+      "type": "指数型-股票",
       "nav_date": "2026-12-04",
       "unit_nav": 0.8763,
       "accum_nav": 0.8763,
@@ -208312,7 +208276,7 @@
     {
       "code": "032410",
       "name": "广发国证2000ETF联接T",
-      "type": "",
+      "type": "指数型-股票",
       "nav_date": "2026-12-04",
       "unit_nav": 1.3943,
       "accum_nav": 1.3943,
@@ -208321,7 +208285,7 @@
     {
       "code": "032411",
       "name": "广发消费品精选混合T",
-      "type": "",
+      "type": "混合型-偏股",
       "nav_date": "2026-12-04",
       "unit_nav": 2.658,
       "accum_nav": 2.658,
