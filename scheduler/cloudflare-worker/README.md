@@ -13,7 +13,7 @@ Standard Time (Asia/Shanghai, UTC+8):
 
 | China time | UTC cron |
 | --- | --- |
-| Weekdays 11:27 | `27 3 * * 1-5` |
+| Weekdays 11:35 | `35 3 * * 1-5` |
 | Weekdays 14:45 | `45 6 * * 1-5` |
 | Weekdays 15:10 | `10 7 * * 1-5` |
 | Weekdays 21:30 | `30 13 * * 1-5` |
@@ -61,4 +61,9 @@ A successful external trigger should produce a GitHub Actions run with:
 - log line: `Dispatch source: cloudflare-cron`
 
 The quote collector must then pass its normal Eastmoney/source-time validation
-and publish `data/indices/latest.json`.
+and publish `data/indices/latest.json`. For the 11:35 trigger, also verify
+`data/indices/snapshots/YYYY-MM-DD.jsonl` on `main` before 12:30 China time.
+Require a `lunch` snapshot from `eastmoney:push2` with a same-day `000852`
+quote timestamp from 11:30 (inclusive) to 13:00 (exclusive), a positive
+finite price, and a finite percentage change. A successful workflow that
+only published a morning or closing quote does not pass this check.
