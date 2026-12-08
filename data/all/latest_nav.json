@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:40:44+08:00",
+  "generated_at": "2026-12-08T14:09:46+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
   "fund_count": 24873,
   "newest_bulk_nav_date": "2026-12-07",
@@ -46682,18 +46682,18 @@
       "code": "008253",
       "name": "华宝致远混合(QDII)A",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.3997,
-      "accum_nav": 1.3997,
+      "nav_date": "2026-12-07",
+      "unit_nav": 1.3819,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "008254",
       "name": "华宝致远混合(QDII)C",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.3611,
-      "accum_nav": 1.3611,
+      "nav_date": "2026-12-07",
+      "unit_nav": 1.3437,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -111932,18 +111932,18 @@
       "code": "017436",
       "name": "华宝纳斯达克精选股票发起式(QDII)A",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.9362,
-      "accum_nav": 1.9362,
+      "nav_date": "2026-12-07",
+      "unit_nav": 1.8834,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "017437",
       "name": "华宝纳斯达克精选股票发起式(QDII)C",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-04",
-      "unit_nav": 1.9089,
-      "accum_nav": 1.9089,
+      "nav_date": "2026-12-07",
+      "unit_nav": 1.8568,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -208932,7 +208932,7 @@
     },
     {
       "code": "050020",
-      "name": "博时抗通胀增强回报",
+      "name": "博时抗通胀增强回报A",
       "type": "QDII-商品",
       "nav_date": "2026-12-04",
       "unit_nav": 0.579,
