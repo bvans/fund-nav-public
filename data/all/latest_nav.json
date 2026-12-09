@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:29:15+08:00",
+  "generated_at": "2026-12-09T11:50:00+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
   "fund_count": 24144,
   "newest_bulk_nav_date": "2026-12-08",
@@ -103659,7 +103659,7 @@
     },
     {
       "code": "016614",
-      "name": "中欧尊悦一年定开债券发起",
+      "name": "中欧尊悦一年定开债券发起A",
       "type": "债券型-长债",
       "nav_date": "2026-12-08",
       "unit_nav": 1.0288,
@@ -196566,7 +196566,7 @@
     },
     {
       "code": "030837",
-      "name": "鹏华全球高收益债T类人民币",
+      "name": "鹏华全球高收益债人民币T",
       "type": "QDII-纯债",
       "nav_date": "2026-12-07",
       "unit_nav": 1.0,
