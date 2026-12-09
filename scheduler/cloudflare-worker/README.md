@@ -10,7 +10,7 @@ Standard Time (Asia/Shanghai, UTC+8):
 
 | China time | UTC cron |
 | --- | --- |
-| Weekdays 11:35 | `35 3 * * 1-5` |
+| Weekdays 11:35 | `35 3 * * MON-FRI` |
 
 ## GitHub token
 
