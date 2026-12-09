@@ -1,10 +1,7 @@
 # Cloudflare external scheduler for index quotes
 
-This Worker is the primary time-sensitive scheduler for
-`.github/workflows/fetch-index-quotes.yml`.
-
-GitHub's own `schedule` remains enabled only as a fallback because scheduled
-workflow events can be delayed substantially.
+This Worker triggers the midday run of `.github/workflows/fetch-index-quotes.yml`.
+The native GitHub schedules are unchanged, including the other collection windows.
 
 ## Schedule
 
@@ -14,9 +11,6 @@ Standard Time (Asia/Shanghai, UTC+8):
 | China time | UTC cron |
 | --- | --- |
 | Weekdays 11:35 | `35 3 * * 1-5` |
-| Weekdays 14:45 | `45 6 * * 1-5` |
-| Weekdays 15:10 | `10 7 * * 1-5` |
-| Weekdays 21:30 | `30 13 * * 1-5` |
 
 ## GitHub token
 
@@ -35,8 +29,8 @@ With Wrangler:
 
 ```bash
 cd scheduler/cloudflare-worker
-npx wrangler secret put GITHUB_TOKEN
 npx wrangler deploy
+npx wrangler secret put GITHUB_TOKEN
 ```
 
 Or add `GITHUB_TOKEN` as a Secret in the Cloudflare Workers dashboard and deploy.
