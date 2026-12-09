@@ -5,13 +5,12 @@
   "compatibility_date": "2026-11-08",
   "triggers": {
     "crons": [
-      "35 3 * * 1-5",
-      "45 6 * * 1-5",
-      "10 7 * * 1-5",
-      "30 13 * * 1-5"
+      "35 3 * * 1-5"
     ]
   },
   "observability": {
     "enabled": true
-  }
+  },
+  "workers_dev": false,
+  "preview_urls": false
 }
