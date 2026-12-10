@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:59:51+08:00",
+  "generated_at": "2026-12-10T15:42:54+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
   "fund_count": 24160,
   "newest_bulk_nav_date": "2026-12-09",
@@ -7361,9 +7361,9 @@
       "code": "001481",
       "name": "华宝标普油气上游股票美元A",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.1315,
-      "accum_nav": 0.1315,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.1318,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -12491,9 +12491,9 @@
       "code": "002423",
       "name": "华宝标普美国消费美元",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.4233,
-      "accum_nav": 0.4233,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.4216,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -42020,9 +42020,9 @@
       "code": "007844",
       "name": "华宝标普油气上游股票人民币C",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.8562,
-      "accum_nav": 0.8562,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.8581,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -43523,9 +43523,9 @@
       "code": "008079",
       "name": "诺德大类精选(FOF)",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.1686,
-      "accum_nav": 1.1686,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.1639,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -44603,18 +44603,18 @@
       "code": "008253",
       "name": "华宝致远混合(QDII)A",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.3924,
-      "accum_nav": 1.3924,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.3932,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "008254",
       "name": "华宝致远混合(QDII)C",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.3539,
-      "accum_nav": 1.3539,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.3547,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -50822,18 +50822,18 @@
       "code": "009213",
       "name": "易方达如意安泰(FOF)A",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.2219,
-      "accum_nav": 1.2219,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.2217,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "009214",
       "name": "易方达如意安泰(FOF)C",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.1991,
-      "accum_nav": 1.1991,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.1988,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -55970,9 +55970,9 @@
       "code": "009975",
       "name": "华宝标普美国消费人民币C",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 2.762,
-      "accum_nav": 2.762,
+      "nav_date": "2026-12-09",
+      "unit_nav": 2.751,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -75752,18 +75752,18 @@
       "code": "012652",
       "name": "易方达优势领航六个月持有混合(FOF)A",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.5169,
-      "accum_nav": 1.5169,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.5055,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "012653",
       "name": "易方达优势领航六个月持有混合(FOF)C",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.4944,
-      "accum_nav": 1.4944,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.4831,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -80234,18 +80234,18 @@
       "code": "013287",
       "name": "易方达优势价值一年持有混合(FOF)A",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.4099,
-      "accum_nav": 1.4099,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.4022,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "013288",
       "name": "易方达优势价值一年持有混合(FOF)C",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.3804,
-      "accum_nav": 1.3804,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.3728,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -85463,18 +85463,18 @@
       "code": "014026",
       "name": "易方达优选星汇六个月持有混合(FOF)A",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.402,
-      "accum_nav": 1.402,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.3924,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "014027",
       "name": "易方达优选星汇六个月持有混合(FOF)C",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.3759,
-      "accum_nav": 1.3759,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.3664,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -93113,36 +93113,36 @@
       "code": "015083",
       "name": "易方达优势驱动一年持有混合(FOF)A",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.5326,
-      "accum_nav": 1.5326,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.5209,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "015084",
       "name": "易方达优势驱动一年持有混合(FOF)C",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.5132,
-      "accum_nav": 1.5132,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.5016,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "015087",
       "name": "易方达优势先锋一年持有混合(FOF)A",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.1763,
-      "accum_nav": 1.1763,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.1694,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "015088",
       "name": "易方达优势先锋一年持有混合(FOF)C",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.1612,
-      "accum_nav": 1.1612,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.1543,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -93158,18 +93158,18 @@
       "code": "015090",
       "name": "易方达优势长兴三个月持有混合(FOF)A",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.061,
-      "accum_nav": 1.061,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.0556,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "015091",
       "name": "易方达优势长兴三个月持有混合(FOF)C",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.0422,
-      "accum_nav": 1.0422,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.0369,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -94355,18 +94355,18 @@
       "code": "015261",
       "name": "易方达如意兴安一年持有混合(FOF)A",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.1116,
-      "accum_nav": 1.1116,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.1106,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "015262",
       "name": "易方达如意兴安一年持有混合(FOF)C",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.0936,
-      "accum_nav": 1.0936,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.0926,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -94607,18 +94607,18 @@
       "code": "015299",
       "name": "华夏纳斯达克100ETF发起式联接(QDII)A",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.8371,
-      "accum_nav": 1.8371,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.8489,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "015300",
       "name": "华夏纳斯达克100ETF发起式联接(QDII)C",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.8117,
-      "accum_nav": 1.8117,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.8233,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -96074,9 +96074,9 @@
       "code": "015518",
       "name": "华夏纳斯达克100ETF发起式联接(QDII)A美元现汇",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.2753,
-      "accum_nav": 0.2753,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.2769,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -100925,9 +100925,9 @@
       "code": "016245",
       "name": "易方达汇康稳健养老目标一年持有混合(FOF)A",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.2167,
-      "accum_nav": 1.2167,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.2145,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -105632,9 +105632,9 @@
       "code": "016927",
       "name": "诺德惠享稳健三个月持有混合(FOF)",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.0529,
-      "accum_nav": 1.0529,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.0528,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -107108,18 +107108,18 @@
       "code": "017144",
       "name": "华宝海外新能源汽车股票发起式(QDII)A",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.148,
-      "accum_nav": 1.148,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.1541,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "017145",
       "name": "华宝海外新能源汽车股票发起式(QDII)C",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.1326,
-      "accum_nav": 1.1326,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.1386,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -107522,9 +107522,9 @@
       "code": "017204",
       "name": "华宝海外科技股票(QDII-LOF)C",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 2.0288,
-      "accum_nav": 2.0288,
+      "nav_date": "2026-12-09",
+      "unit_nav": 2.055,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -108008,9 +108008,9 @@
       "code": "017331",
       "name": "易方达汇康稳健养老目标一年持有混合(FOF)Y",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.2163,
-      "accum_nav": 1.2163,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.2142,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -108278,18 +108278,18 @@
       "code": "017436",
       "name": "华宝纳斯达克精选股票发起式(QDII)A",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.8859,
-      "accum_nav": 1.8859,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.9248,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "017437",
       "name": "华宝纳斯达克精选股票发起式(QDII)C",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.8592,
-      "accum_nav": 1.8592,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.8976,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -109421,18 +109421,18 @@
       "code": "017594",
       "name": "易方达稳健腾享六个月持有混合(FOF)A",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.0854,
-      "accum_nav": 1.0854,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.0852,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "017595",
       "name": "易方达稳健腾享六个月持有混合(FOF)C",
       "type": "FOF-稳健型",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.0748,
-      "accum_nav": 1.0748,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.0745,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -112508,9 +112508,9 @@
       "code": "018066",
       "name": "华夏标普500ETF发起式联接(QDII)A(美元)",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.2411,
-      "accum_nav": 0.2411,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.2412,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -133316,9 +133316,9 @@
       "code": "020969",
       "name": "中信保诚全球商品(QDII)C",
       "type": "QDII-商品",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.8266,
-      "accum_nav": 0.8266,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.844,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -186362,18 +186362,18 @@
       "code": "027755",
       "name": "华宝医药精选混合(QDII)A",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.9566,
-      "accum_nav": 0.9566,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.9469,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "027756",
       "name": "华宝医药精选混合(QDII)C",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.9555,
-      "accum_nav": 0.9555,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.9458,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -206315,9 +206315,9 @@
       "code": "162411",
       "name": "华宝标普油气上游股票人民币A",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.8819,
-      "accum_nav": 0.8819,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.8838,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -206342,9 +206342,9 @@
       "code": "162415",
       "name": "华宝标普美国消费人民币A",
       "type": "指数型-海外股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 2.839,
-      "accum_nav": 2.839,
+      "nav_date": "2026-12-09",
+      "unit_nav": 2.828,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -207233,9 +207233,9 @@
       "code": "165513",
       "name": "中信保诚全球商品(QDII)A",
       "type": "QDII-商品",
-      "nav_date": "2026-12-08",
-      "unit_nav": 0.8544,
-      "accum_nav": 0.8544,
+      "nav_date": "2026-12-09",
+      "unit_nav": 0.8724,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -209168,9 +209168,9 @@
       "code": "241001",
       "name": "华宝海外中国成长混合",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-08",
-      "unit_nav": 1.265,
-      "accum_nav": 1.265,
+      "nav_date": "2026-12-09",
+      "unit_nav": 1.251,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -212525,9 +212525,9 @@
       "code": "501312",
       "name": "华宝海外科技股票(QDII-LOF)A",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-08",
-      "unit_nav": 2.0488,
-      "accum_nav": 2.0488,
+      "nav_date": "2026-12-09",
+      "unit_nav": 2.0753,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
