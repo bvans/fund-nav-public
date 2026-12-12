@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-12T15:54:04+08:00",
+  "generated_at": "2026-12-12T17:46:09+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
-  "fund_count": 25040,
+  "fund_count": 25048,
   "newest_bulk_nav_date": "2026-12-11",
   "funds": [
     {
@@ -39890,6 +39890,15 @@
       "nav_date": "2026-12-11",
       "unit_nav": 1.0453,
       "accum_nav": 1.2751,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "007270",
+      "name": "诺安合润六个月定开债",
+      "type": "",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -192488,6 +192497,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "028274",
+      "name": "诺安瑞祥90天持有债券A",
+      "type": "债券型-混合一级",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "028275",
+      "name": "诺安瑞祥90天持有债券C",
+      "type": "债券型-混合一级",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "028276",
       "name": "诺安中证同业存单AAA指数7天持有期",
       "type": "指数型-固收",
@@ -194340,6 +194367,24 @@
       "unit_nav": 1.0005,
       "accum_nav": 1.0005,
       "source": "eastmoney:lsjz-repair"
+    },
+    {
+      "code": "028617",
+      "name": "路博迈锐翼量化选股股票A",
+      "type": "股票型",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "028618",
+      "name": "路博迈锐翼量化选股股票C",
+      "type": "股票型",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028621",
@@ -198635,6 +198680,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "029559",
+      "name": "永赢远见增强债券A",
+      "type": "债券型-混合二级",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "029560",
+      "name": "永赢远见增强债券C",
+      "type": "债券型-混合二级",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "029561",
       "name": "中海稳鑫63个月封闭债券",
       "type": "债券型-长债",
@@ -198749,6 +198812,15 @@
       "nav_date": "2026-12-11",
       "unit_nav": 0.9696,
       "accum_nav": 0.9696,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "029591",
+      "name": "博道恒利63个月封闭式债券",
+      "type": "",
+      "nav_date": "2026-12-11",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
       "source": "eastmoney:bulk-daily"
     },
     {
