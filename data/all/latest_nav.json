@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:01:36+08:00",
+  "generated_at": "2026-12-18T06:14:56+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
   "fund_count": 24689,
   "newest_bulk_nav_date": "2026-12-17",
@@ -206953,7 +206953,7 @@
     {
       "code": "032880",
       "name": "景顺长城稳健增益债券Y",
-      "type": "",
+      "type": "债券型-混合二级",
       "nav_date": "2026-12-17",
       "unit_nav": 1.1627,
       "accum_nav": 1.1627,
