@@ -45,7 +45,7 @@ concurrency:
 jobs:
   fetch-index-quotes:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: ${{ github.event_name == 'workflow_dispatch' && inputs.source == 'cloudflare-cron' && 25 || 15 }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -65,15 +65,74 @@ jobs:
         run: python -m unittest tests.test_index_quotes -v
 
       - name: Fetch Eastmoney index quotes
+        id: quotes
         shell: bash
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+          DISPATCH_SOURCE: ${{ inputs.source }}
+          DISPATCH_AT: ${{ inputs.scheduled_at }}
         run: |
           set -euo pipefail
           echo "UTC now: $(date -u '+%Y-%m-%d %H:%M:%S UTC')"
           echo "Shanghai now: $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M:%S %Z')"
-          echo "Event name: ${{ github.event_name }}"
-          echo "Triggered schedule: ${{ github.event.schedule }}"
-          echo "Dispatch source: ${{ inputs.source }}"
-          echo "Dispatch scheduled_at: ${{ inputs.scheduled_at }}"
+          echo "Event name: $EVENT_NAME"
+          echo "Triggered schedule: $EVENT_SCHEDULE"
+          echo "Dispatch source: $DISPATCH_SOURCE"
+          echo "Dispatch scheduled_at: $DISPATCH_AT"
+
+          # This guard is shared by the dated snapshot and the recovered quote.
+          has_lunch_quote() {
+            python - "$1" "$today" <<'PY'
+          import json
+          import math
+          import sys
+          from datetime import datetime, timedelta, timezone
+          from pathlib import Path
+
+          cst = timezone(timedelta(hours=8))
+          path = Path(sys.argv[1])
+          today = sys.argv[2]
+
+          def valid(snapshot):
+              if not isinstance(snapshot, dict):
+                  return False
+              if snapshot.get("source") != "eastmoney:push2" or snapshot.get("market_phase") != "lunch":
+                  return False
+              rows = snapshot.get("indices")
+              if not isinstance(rows, list):
+                  return False
+              for row in rows:
+                  if not isinstance(row, dict) or row.get("code") != "000852" or row.get("source_date") != today:
+                      continue
+                  try:
+                      stamp = datetime.fromisoformat(row["source_time"])
+                      if stamp.tzinfo is None:
+                          continue
+                      local = stamp.astimezone(cst)
+                      price, pct = row["price"], row["pct_change"]
+                      if (local.date().isoformat() == today and 1130 <= local.hour * 100 + local.minute < 1300
+                          and type(price) in (int, float) and math.isfinite(price) and price > 0
+                          and type(pct) in (int, float) and math.isfinite(pct)):
+                          return True
+                  except (AttributeError, KeyError, OverflowError, TypeError, ValueError):
+                      continue
+              return False
+
+          raw = path.read_text(encoding="utf-8")
+          try:
+              sys.exit(0 if valid(json.loads(raw)) else 1)
+          except json.JSONDecodeError:
+              for line in raw.splitlines():
+                  try:
+                      if valid(json.loads(line)):
+                          sys.exit(0)
+                  except json.JSONDecodeError:
+                      continue
+          sys.exit(1)
+          PY
+          }
+
           for attempt in 1 2 3; do
             if python fetch_index_quotes.py && python verify_index_quote.py; then
               exit 0
@@ -81,10 +140,46 @@ jobs:
             echo "::warning::Attempt $attempt failed or quote stale"
             if [ "$attempt" -lt 3 ]; then sleep 30; fi
           done
+
+          # Retry once after a cooling-off interval, only for today's 11:35 Worker.
+          if [[ "$EVENT_NAME" == "workflow_dispatch" && "$DISPATCH_SOURCE" == "cloudflare-cron" ]]; then
+            today="$(TZ=Asia/Shanghai date +%F)"
+            scheduled="$(TZ=Asia/Shanghai date -d "$DISPATCH_AT" '+%F %H%M' 2>/dev/null || true)"
+            in_window() {
+              local clock_now
+              clock_now="$(TZ=Asia/Shanghai date +%H%M)"
+              [[ "$(TZ=Asia/Shanghai date +%F)" == "$today" && "$clock_now" > "1129" && "$clock_now" < "1220" ]]
+            }
+            if [[ "$scheduled" == "$today 1135" ]] && in_window; then
+              sleep 180
+              if in_window; then
+                git fetch --no-tags origin main
+                snapshot="data/indices/snapshots/$today.jsonl"
+                captured="$(mktemp)"
+                trap 'rm -f "$captured"' EXIT
+                if git cat-file -e "FETCH_HEAD:$snapshot"; then
+                  git show "FETCH_HEAD:$snapshot" > "$captured"
+                  if has_lunch_quote "$captured"; then
+                    echo "Lunch fallback skipped: main already contains a valid CSI1000 lunch quote."
+                    echo "skip_publish=true" >> "$GITHUB_OUTPUT"
+                    exit 0
+                  fi
+                fi
+                if in_window; then
+                  echo "Lunch fallback: attempting Eastmoney once more."
+                  if timeout 300s python fetch_index_quotes.py && python verify_index_quote.py \
+                    && has_lunch_quote data/indices/latest.json; then
+                    exit 0
+                  fi
+                fi
+              fi
+            fi
+          fi
           echo "::error::Eastmoney quote not valid after retries"
           exit 1
 
       - name: Commit index data
+        if: ${{ steps.quotes.outputs.skip_publish != 'true' }}
         shell: bash
         run: |
           set -euo pipefail
