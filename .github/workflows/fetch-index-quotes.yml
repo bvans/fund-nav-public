@@ -81,7 +81,7 @@ jobs:
           echo "Dispatch source: $DISPATCH_SOURCE"
           echo "Dispatch scheduled_at: $DISPATCH_AT"
 
-          # This guard is shared by the dated snapshot and the recovered quote.
+          # Use the report's lunch criteria for this dispatch and the dated snapshot.
           has_lunch_quote() {
             python - "$1" "$today" <<'PY'
           import json
@@ -133,8 +133,25 @@ jobs:
           PY
           }
 
+          today="$(TZ=Asia/Shanghai date +%F)"
+          lunch_dispatch=false
+          if [[ "$EVENT_NAME" == "workflow_dispatch" && "$DISPATCH_SOURCE" == "cloudflare-cron" && -n "$DISPATCH_AT" ]]; then
+            scheduled="$(TZ=Asia/Shanghai date -d "$DISPATCH_AT" '+%F %H%M' 2>/dev/null || true)"
+            if [[ "$scheduled" == "$today 1135" ]]; then
+              lunch_dispatch=true
+            fi
+          fi
+
+          verify_fetched_quote() {
+            python verify_index_quote.py || return 1
+            if [[ "$lunch_dispatch" == true ]] && ! has_lunch_quote data/indices/latest.json; then
+              echo "::warning::CSI1000 source quote does not qualify for the lunch report"
+              return 1
+            fi
+          }
+
           for attempt in 1 2 3; do
-            if python fetch_index_quotes.py && python verify_index_quote.py; then
+            if python fetch_index_quotes.py && verify_fetched_quote; then
               exit 0
             fi
             echo "::warning::Attempt $attempt failed or quote stale"
@@ -142,35 +159,30 @@ jobs:
           done
 
           # Retry once after a cooling-off interval, only for today's 11:35 Worker.
-          if [[ "$EVENT_NAME" == "workflow_dispatch" && "$DISPATCH_SOURCE" == "cloudflare-cron" ]]; then
-            today="$(TZ=Asia/Shanghai date +%F)"
-            scheduled="$(TZ=Asia/Shanghai date -d "$DISPATCH_AT" '+%F %H%M' 2>/dev/null || true)"
-            in_window() {
-              local clock_now
-              clock_now="$(TZ=Asia/Shanghai date +%H%M)"
-              [[ "$(TZ=Asia/Shanghai date +%F)" == "$today" && "$clock_now" > "1129" && "$clock_now" < "1220" ]]
-            }
-            if [[ "$scheduled" == "$today 1135" ]] && in_window; then
-              sleep 180
-              if in_window; then
-                git fetch --no-tags origin main
-                snapshot="data/indices/snapshots/$today.jsonl"
-                captured="$(mktemp)"
-                trap 'rm -f "$captured"' EXIT
-                if git cat-file -e "FETCH_HEAD:$snapshot"; then
-                  git show "FETCH_HEAD:$snapshot" > "$captured"
-                  if has_lunch_quote "$captured"; then
-                    echo "Lunch fallback skipped: main already contains a valid CSI1000 lunch quote."
-                    echo "skip_publish=true" >> "$GITHUB_OUTPUT"
-                    exit 0
-                  fi
+          in_window() {
+            local clock_now
+            clock_now="$(TZ=Asia/Shanghai date +%H%M)"
+            [[ "$(TZ=Asia/Shanghai date +%F)" == "$today" && "$clock_now" > "1129" && "$clock_now" < "1220" ]]
+          }
+          if [[ "$lunch_dispatch" == true ]] && in_window; then
+            sleep 180
+            if in_window; then
+              git fetch --no-tags origin main
+              snapshot="data/indices/snapshots/$today.jsonl"
+              captured="$(mktemp)"
+              trap 'rm -f "$captured"' EXIT
+              if git cat-file -e "FETCH_HEAD:$snapshot"; then
+                git show "FETCH_HEAD:$snapshot" > "$captured"
+                if has_lunch_quote "$captured"; then
+                  echo "Lunch fallback skipped: main already contains a valid CSI1000 lunch quote."
+                  echo "skip_publish=true" >> "$GITHUB_OUTPUT"
+                  exit 0
                 fi
-                if in_window; then
-                  echo "Lunch fallback: attempting Eastmoney once more."
-                  if timeout 300s python fetch_index_quotes.py && python verify_index_quote.py \
-                    && has_lunch_quote data/indices/latest.json; then
-                    exit 0
-                  fi
+              fi
+              if in_window; then
+                echo "Lunch fallback: attempting Eastmoney once more."
+                if timeout 300s python fetch_index_quotes.py && verify_fetched_quote; then
+                  exit 0
                 fi
               fi
             fi
