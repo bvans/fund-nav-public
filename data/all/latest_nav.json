@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T05:05:13+08:00",
+  "generated_at": "2026-12-23T07:18:10+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
   "fund_count": 24933,
   "newest_bulk_nav_date": "2026-12-22",
@@ -186656,6 +186656,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "027842",
+      "name": "广发悦信稳健3个月持有混合(FOF)A",
+      "type": "FOF-均衡型",
+      "nav_date": "2026-12-22",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "027843",
+      "name": "广发悦信稳健3个月持有混合(FOF)C",
+      "type": "FOF-均衡型",
+      "nav_date": "2026-12-22",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "027846",
       "name": "兴业中证800指数增强A",
       "type": "指数型-股票",
@@ -189542,24 +189560,6 @@
       "nav_date": "2026-12-22",
       "unit_nav": 0.9987,
       "accum_nav": 0.9987,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "028619",
-      "name": "东财电池A",
-      "type": "指数型-股票",
-      "nav_date": "2026-12-22",
-      "unit_nav": 1.0001,
-      "accum_nav": 1.0001,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "028620",
-      "name": "东财电池C",
-      "type": "指数型-股票",
-      "nav_date": "2026-12-22",
-      "unit_nav": 1.0,
-      "accum_nav": 1.0,
       "source": "eastmoney:bulk-daily"
     },
     {
