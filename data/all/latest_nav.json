@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T06:46:21+08:00",
+  "generated_at": "2026-12-22T08:48:28+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
-  "fund_count": 25648,
+  "fund_count": 25644,
   "newest_bulk_nav_date": "2026-12-21",
   "funds": [
     {
@@ -42884,18 +42884,18 @@
       "code": "007710",
       "name": "格林泓泰三个月定开债A",
       "type": "债券型-利率债",
-      "nav_date": "2026-12-21",
-      "unit_nav": 1.0368,
-      "accum_nav": null,
+      "nav_date": "2026-12-18",
+      "unit_nav": 1.0369,
+      "accum_nav": 1.2879,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "007711",
       "name": "格林泓泰三个月定开债C",
       "type": "债券型-利率债",
-      "nav_date": "2026-12-21",
-      "unit_nav": 1.0366,
-      "accum_nav": null,
+      "nav_date": "2026-12-18",
+      "unit_nav": 1.0367,
+      "accum_nav": 1.3027,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -62609,24 +62609,6 @@
       "source": "eastmoney:bulk-daily"
     },
     {
-      "code": "010503",
-      "name": "招商稳兴混合A",
-      "type": "混合型-偏债",
-      "nav_date": "2026-12-21",
-      "unit_nav": 0.9973,
-      "accum_nav": 0.9973,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "010504",
-      "name": "招商稳兴混合C",
-      "type": "混合型-偏债",
-      "nav_date": "2026-12-21",
-      "unit_nav": 0.9786,
-      "accum_nav": 0.9786,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
       "code": "010505",
       "name": "申万菱信创业板量化精选股票C",
       "type": "股票型",
@@ -71669,24 +71651,6 @@
       "nav_date": "2026-12-21",
       "unit_nav": 0.965,
       "accum_nav": 0.965,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "011736",
-      "name": "宝盈祥庆9个月持有混合A",
-      "type": "混合型-偏债",
-      "nav_date": "2026-12-21",
-      "unit_nav": 0.9511,
-      "accum_nav": 0.9511,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "011737",
-      "name": "宝盈祥庆9个月持有混合C",
-      "type": "混合型-偏债",
-      "nav_date": "2026-12-21",
-      "unit_nav": 0.9308,
-      "accum_nav": 0.9308,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -185870,7 +185834,7 @@
       "nav_date": "2026-12-18",
       "unit_nav": 0.805,
       "accum_nav": 0.805,
-      "source": "eastmoney:lsjz-repair"
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "027164",
@@ -201212,9 +201176,9 @@
       "code": "030229",
       "name": "上银中证500指数增强型T",
       "type": "指数型-股票",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.1261,
-      "accum_nav": 1.1261,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.14,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -202976,9 +202940,9 @@
       "code": "030468",
       "name": "上银新兴价值成长混合T",
       "type": "混合型-灵活",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.214,
-      "accum_nav": 1.214,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.213,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -211526,9 +211490,9 @@
       "code": "031848",
       "name": "上银政策性金融债债券T",
       "type": "债券型-利率债",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.0704,
-      "accum_nav": 1.0704,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.07,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -211589,18 +211553,18 @@
       "code": "031858",
       "name": "上银可转债精选债券T",
       "type": "债券型-混合二级",
-      "nav_date": "2026-12-18",
-      "unit_nav": 0.8189,
-      "accum_nav": 0.8189,
+      "nav_date": "2026-12-21",
+      "unit_nav": 0.8246,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "031859",
       "name": "上银聚泽益债券T",
       "type": "债券型-中短债",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.0438,
-      "accum_nav": 1.0438,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.0437,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -211706,18 +211670,18 @@
       "code": "031873",
       "name": "上银慧鼎利债券T",
       "type": "债券型-长债",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.0611,
-      "accum_nav": 1.0611,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.0608,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "031875",
       "name": "上银创业板50指数发起式T",
       "type": "指数型-股票",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.1253,
-      "accum_nav": 1.1253,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.1362,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -212075,18 +212039,18 @@
       "code": "031924",
       "name": "上银中证半导体产业指数发起式T",
       "type": "指数型-股票",
-      "nav_date": "2026-12-18",
-      "unit_nav": 2.21,
-      "accum_nav": 2.21,
+      "nav_date": "2026-12-21",
+      "unit_nav": 2.1803,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "031926",
       "name": "上银鑫卓混合T",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.3657,
-      "accum_nav": 1.3657,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.3561,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -213362,9 +213326,9 @@
       "code": "032132",
       "name": "上银慧永利中短期债券T",
       "type": "债券型-中短债",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.0623,
-      "accum_nav": 1.0623,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.0622,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -213416,9 +213380,9 @@
       "code": "032141",
       "name": "上银国证自由现金流指数T",
       "type": "指数型-股票",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.0633,
-      "accum_nav": 1.0633,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.0635,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -214190,9 +214154,9 @@
       "code": "032271",
       "name": "上银数字经济混合发起式T",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.9207,
-      "accum_nav": 1.9207,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.898,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -214217,27 +214181,27 @@
       "code": "032280",
       "name": "上银鑫达灵活配置混合T",
       "type": "混合型-灵活",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.2811,
-      "accum_nav": 1.2811,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.284,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "032281",
       "name": "上银中债1-3年农发行债券指数T",
       "type": "指数型-固收",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.0444,
-      "accum_nav": 1.0444,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.0443,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "032282",
       "name": "上银慧添利债券T",
       "type": "债券型-长债",
-      "nav_date": "2026-12-18",
-      "unit_nav": 1.0364,
-      "accum_nav": 1.0364,
+      "nav_date": "2026-12-21",
+      "unit_nav": 1.0359,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -214820,9 +214784,9 @@
       "code": "032388",
       "name": "上银医疗健康混合T",
       "type": "混合型-偏股",
-      "nav_date": "2026-12-18",
-      "unit_nav": 0.6217,
-      "accum_nav": 0.6217,
+      "nav_date": "2026-12-21",
+      "unit_nav": 0.6339,
+      "accum_nav": null,
       "source": "eastmoney:lsjz-repair"
     },
     {
