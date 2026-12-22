@@ -5,7 +5,7 @@
   "history_secid": "0.399001",
   "source": "tencent:newfqkline",
   "source_host": "proxy.finance.qq.com",
-  "checked_at": "2026-12-22T11:36:08+08:00",
+  "checked_at": "2026-12-22T18:32:57+08:00",
   "bars": [
     {
       "date": "2026-06-15",
@@ -1687,11 +1687,11 @@
     {
       "date": "2026-12-22",
       "open": 10810.58,
-      "close": 10702.73,
+      "close": 10621.37,
       "high": 10871.72,
-      "low": 10684.87,
-      "volume": 346942497.0,
-      "amount": 488507070000.0,
+      "low": 10620.22,
+      "volume": 539738464.0,
+      "amount": 789826335100.0,
       "amplitude_pct": null,
       "pct_change": null,
       "change": null,
