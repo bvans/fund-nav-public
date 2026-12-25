@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:55:57+08:00",
+  "generated_at": "2026-12-26T07:03:23+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
   "fund_count": 25835,
   "newest_bulk_nav_date": "2026-12-25",
@@ -211157,9 +211157,9 @@
       "code": "031590",
       "name": "创金合信全球医药生物股票发起(QDII)T",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-25",
+      "nav_date": "2026-12-24",
       "unit_nav": 1.3319,
-      "accum_nav": null,
+      "accum_nav": 1.3319,
       "source": "eastmoney:lsjz-repair"
     },
     {
