@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T08:20:18+08:00",
+  "generated_at": "2026-12-29T10:00:26+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
-  "fund_count": 25873,
+  "fund_count": 25871,
   "newest_bulk_nav_date": "2026-12-28",
   "funds": [
     {
@@ -132708,24 +132708,6 @@
       "unit_nav": 1.0684,
       "accum_nav": 1.0684,
       "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "020474",
-      "name": "中欧产业优选混合A",
-      "type": "混合型-偏股",
-      "nav_date": "2026-12-25",
-      "unit_nav": 0.9342,
-      "accum_nav": 0.9342,
-      "source": "eastmoney:lsjz-repair"
-    },
-    {
-      "code": "020475",
-      "name": "中欧产业优选混合C",
-      "type": "混合型-偏股",
-      "nav_date": "2026-12-25",
-      "unit_nav": 0.9182,
-      "accum_nav": 0.9182,
-      "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "020476",
