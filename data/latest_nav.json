@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:04:31+08:00",
+  "generated_at": "2026-12-30T02:15:16+08:00",
   "query_mode": "configured",
   "request_id": null,
   "fund_count": 51,
@@ -11,15 +11,15 @@
     {
       "code": "000218",
       "name": "国泰黄金ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 2.7942,
+      "nav_date": "2026-12-29",
+      "unit_nav": 2.8037,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.7942
+        2.8037
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:18+08:00",
+      "checked_at": "2026-12-30T02:14:57+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -28,16 +28,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 2.7942,
+          "nav_date": "2026-12-29",
+          "unit_nav": 2.8037,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -48,15 +48,15 @@
     {
       "code": "000311",
       "name": "景顺长城沪深300指数增强A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 2.414,
+      "nav_date": "2026-12-29",
+      "unit_nav": 2.424,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.414
+        2.424
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:23+08:00",
+      "checked_at": "2026-12-30T02:15:16+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -65,16 +65,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:00+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 2.414,
+          "nav_date": "2026-12-29",
+          "unit_nav": 2.424,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:00+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -85,15 +85,15 @@
     {
       "code": "000480",
       "name": "东方红新动力混合A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 5.824,
+      "nav_date": "2026-12-29",
+      "unit_nav": 5.851,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        5.824
+        5.851
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:19+08:00",
+      "checked_at": "2026-12-30T02:14:57+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -102,16 +102,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 5.824,
+          "nav_date": "2026-12-29",
+          "unit_nav": 5.851,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -122,15 +122,15 @@
     {
       "code": "000628",
       "name": "大成高鑫股票A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 4.8815,
+      "nav_date": "2026-12-29",
+      "unit_nav": 4.8708,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        4.8815
+        4.8708
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:22+08:00",
+      "checked_at": "2026-12-30T02:15:01+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -139,16 +139,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:59+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 4.8815,
+          "nav_date": "2026-12-29",
+          "unit_nav": 4.8708,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:59+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -159,16 +159,16 @@
     {
       "code": "001061",
       "name": "华夏收益债券(QDII)A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.3686,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.3685,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.3686
+        1.3685
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:31+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:12+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -176,16 +176,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.3686,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.3685,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -196,15 +196,15 @@
     {
       "code": "003547",
       "name": "鹏华丰禄债券A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.0553,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.0557,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.0553
+        1.0557
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:30+08:00",
+      "checked_at": "2026-12-30T02:15:10+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -213,16 +213,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:09+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.0553,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.0557,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:09+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -233,15 +233,15 @@
     {
       "code": "005051",
       "name": "摩根标普港股通低波红利指数A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.2693,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.2739,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.2693
+        1.2739
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:19+08:00",
+      "checked_at": "2026-12-30T02:14:57+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -250,16 +250,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.2693,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.2739,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -270,16 +270,16 @@
     {
       "code": "005613",
       "name": "摩根富时发达市场REITs指数(QDII)人民币A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.5253,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.5259,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.5253
+        1.5259
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:20+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:14:58+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -287,16 +287,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:18+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.5253,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.5259,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:18+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -307,15 +307,15 @@
     {
       "code": "006594",
       "name": "博道中证500增强C",
-      "nav_date": "2026-12-28",
-      "unit_nav": 2.0649,
+      "nav_date": "2026-12-29",
+      "unit_nav": 2.0706,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.0649
+        2.0706
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:23+08:00",
+      "checked_at": "2026-12-30T02:15:02+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -324,16 +324,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:01+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 2.0649,
+          "nav_date": "2026-12-29",
+          "unit_nav": 2.0706,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:01+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -344,16 +344,16 @@
     {
       "code": "007721",
       "name": "天弘标普500发起(QDII-FOF)A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.1672,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.1639,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.1672
+        2.1639
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:23+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:03+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -361,16 +361,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:22+08:00",
+          "checked_at": "2026-12-30T02:15:01+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.1672,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.1639,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:22+08:00",
+          "checked_at": "2026-12-30T02:15:01+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -381,16 +381,16 @@
     {
       "code": "007722",
       "name": "天弘标普500发起(QDII-FOF)C",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.1254,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.1221,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.1254
+        2.1221
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:29+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:09+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -398,16 +398,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:08+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.1254,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.1221,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:08+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -418,15 +418,15 @@
     {
       "code": "007751",
       "name": "景顺长城沪港深红利成长低波指数A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.2645,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.2694,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.2645
+        1.2694
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:30+08:00",
+      "checked_at": "2026-12-30T02:15:11+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -435,16 +435,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.2645,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.2694,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -455,15 +455,15 @@
     {
       "code": "008163",
       "name": "南方标普红利低波50ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.1432,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.1431,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.1432
+        1.1431
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:19+08:00",
+      "checked_at": "2026-12-30T02:14:58+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -472,16 +472,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:18+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.1432,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.1431,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:18+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -492,15 +492,15 @@
     {
       "code": "008928",
       "name": "宏利消费红利指数A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.3741,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.3791,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.3741
+        1.3791
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:18+08:00",
+      "checked_at": "2026-12-30T02:14:57+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -509,16 +509,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.3741,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.3791,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -529,15 +529,15 @@
     {
       "code": "010771",
       "name": "天弘国证消费100指数增强发起A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 0.7864,
+      "nav_date": "2026-12-29",
+      "unit_nav": 0.7929,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.7864
+        0.7929
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:21+08:00",
+      "checked_at": "2026-12-30T02:15:00+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -546,16 +546,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:58+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 0.7864,
+          "nav_date": "2026-12-29",
+          "unit_nav": 0.7929,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:58+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -566,15 +566,15 @@
     {
       "code": "013127",
       "name": "汇添富恒生科技ETF联接发起式(QDII)A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 0.5522,
+      "nav_date": "2026-12-29",
+      "unit_nav": 0.5547,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.5522
+        0.5547
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:21+08:00",
+      "checked_at": "2026-12-30T02:14:59+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -583,16 +583,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:58+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 0.5522,
+          "nav_date": "2026-12-29",
+          "unit_nav": 0.5547,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:58+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -603,15 +603,15 @@
     {
       "code": "013308",
       "name": "易方达恒生科技ETF联接(QDII)A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 0.8349,
+      "nav_date": "2026-12-29",
+      "unit_nav": 0.8387,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.8349
+        0.8387
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:20+08:00",
+      "checked_at": "2026-12-30T02:14:59+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -620,16 +620,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 0.8349,
+          "nav_date": "2026-12-29",
+          "unit_nav": 0.8387,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -640,16 +640,16 @@
     {
       "code": "016452",
       "name": "南方纳斯达克100指数发起(QDII)A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.1547,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.1493,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.1547
+        2.1493
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:22+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:01+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -657,16 +657,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:00+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.1547,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.1493,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:00+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -677,16 +677,16 @@
     {
       "code": "016532",
       "name": "嘉实纳斯达克100ETF发起联接(QDII)A人民币",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.0586,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.0533,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.0586
+        2.0533
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:28+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:08+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -694,16 +694,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:07+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.0586,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.0533,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:07+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -714,16 +714,16 @@
     {
       "code": "017091",
       "name": "景顺长城纳斯达克科技ETF联接(QDII)A人民币",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.5365,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.5304,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.5365
+        2.5304
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:27+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:06+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -731,16 +731,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.5365,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.5304,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -751,15 +751,15 @@
     {
       "code": "017423",
       "name": "天弘中证同业存单AAA指数7天持有C",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.0746,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.0747,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.0746
+        1.0747
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:31+08:00",
+      "checked_at": "2026-12-30T02:15:11+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -768,16 +768,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.0746,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.0747,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -788,16 +788,16 @@
     {
       "code": "017436",
       "name": "华宝纳斯达克精选股票发起式(QDII)A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.0498,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.0377,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.0498
+        2.0377
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:20+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:13+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -805,16 +805,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.0498,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.0377,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -825,16 +825,16 @@
     {
       "code": "017437",
       "name": "华宝纳斯达克精选股票发起式(QDII)C",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.0205,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.0084,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.0205
+        2.0084
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:23+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:02+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -842,16 +842,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:22+08:00",
+          "checked_at": "2026-12-30T02:15:01+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.0205,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.0084,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:22+08:00",
+          "checked_at": "2026-12-30T02:15:01+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -862,16 +862,16 @@
     {
       "code": "017641",
       "name": "摩根标普500指数(QDII)人民币A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.6372,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.6352,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.6372
+        1.6352
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:24+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:04+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -879,16 +879,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:02+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.6372,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.6352,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:02+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -899,15 +899,15 @@
     {
       "code": "017644",
       "name": "博道中证1000指数增强A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.4387,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.4457,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.4387
+        1.4457
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:20+08:00",
+      "checked_at": "2026-12-30T02:14:58+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -916,16 +916,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:18+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.4387,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.4457,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:18+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -936,15 +936,15 @@
     {
       "code": "017937",
       "name": "易方达中证医疗ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 0.7528,
+      "nav_date": "2026-12-29",
+      "unit_nav": 0.7533,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.7528
+        0.7533
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:20+08:00",
+      "checked_at": "2026-12-30T02:15:13+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -953,16 +953,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 0.7528,
+          "nav_date": "2026-12-29",
+          "unit_nav": 0.7533,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:19+08:00",
+          "checked_at": "2026-12-30T02:14:57+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -973,16 +973,16 @@
     {
       "code": "018043",
       "name": "天弘纳斯达克100指数发起(QDII)A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.9189,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.9141,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.9189
+        1.9141
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:28+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:07+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -990,16 +990,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:06+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.9189,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.9141,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:06+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1010,16 +1010,16 @@
     {
       "code": "018044",
       "name": "天弘纳斯达克100指数发起(QDII)C",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.9015,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.8967,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.9015
+        1.8967
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:28+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:07+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1027,16 +1027,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:06+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.9015,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.8967,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:06+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1047,15 +1047,15 @@
     {
       "code": "018099",
       "name": "方正富邦保险主题指数(LOF)C",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.056,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.063,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.056
+        1.063
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:30+08:00",
+      "checked_at": "2026-12-30T02:15:10+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1064,16 +1064,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:09+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.056,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.063,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:09+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1084,16 +1084,16 @@
     {
       "code": "019118",
       "name": "景顺长城纳斯达克科技ETF联接(QDII)E人民币",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.5173,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.5112,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.5173
+        2.5112
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:28+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:06+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1101,16 +1101,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.5173,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.5112,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1121,16 +1121,16 @@
     {
       "code": "019172",
       "name": "摩根纳斯达克100指数(QDII)人民币A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.6499,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.6459,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.6499
+        1.6459
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:26+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:04+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1138,16 +1138,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:03+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.6499,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.6459,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:03+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1158,15 +1158,15 @@
     {
       "code": "019260",
       "name": "富国恒生红利ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.2342,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.24,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.2342
+        1.24
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:29+08:00",
+      "checked_at": "2026-12-30T02:15:10+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1175,16 +1175,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:08+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.2342,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.24,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:08+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1195,16 +1195,16 @@
     {
       "code": "019441",
       "name": "万家纳斯达克100指数发起式(QDII)A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.5921,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.5881,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.5921
+        1.5881
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:25+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:03+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1212,16 +1212,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:24+08:00",
+          "checked_at": "2026-12-30T02:15:03+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.5921,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.5881,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:24+08:00",
+          "checked_at": "2026-12-30T02:15:03+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1232,16 +1232,16 @@
     {
       "code": "019442",
       "name": "万家纳斯达克100指数发起式(QDII)C",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.5808,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.5768,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.5808
+        1.5768
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:26+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:04+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1249,16 +1249,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:24+08:00",
+          "checked_at": "2026-12-30T02:15:03+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.5808,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.5768,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:24+08:00",
+          "checked_at": "2026-12-30T02:15:03+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1269,16 +1269,16 @@
     {
       "code": "019524",
       "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.5566,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.5526,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.5566
+        1.5526
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:26+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:05+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1286,16 +1286,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:25+08:00",
+          "checked_at": "2026-12-30T02:15:04+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.5566,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.5526,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:25+08:00",
+          "checked_at": "2026-12-30T02:15:04+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1306,16 +1306,16 @@
     {
       "code": "019736",
       "name": "宝盈纳斯达克100指数发起(QDII)A人民币",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.4067,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.4032,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.4067
+        1.4032
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:27+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:05+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1323,16 +1323,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:04+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.4067,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.4032,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:04+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1343,16 +1343,16 @@
     {
       "code": "019737",
       "name": "宝盈纳斯达克100指数发起(QDII)C人民币",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.3958,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.3923,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.3958
+        1.3923
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:27+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:05+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1360,16 +1360,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.3958,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.3923,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:26+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1380,15 +1380,15 @@
     {
       "code": "021457",
       "name": "易方达港股通红利低波ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.1622,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.1675,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.1622
+        1.1675
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:21+08:00",
+      "checked_at": "2026-12-30T02:15:00+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1397,16 +1397,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:59+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.1622,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.1675,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:59+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1417,15 +1417,15 @@
     {
       "code": "021550",
       "name": "博时中证红利低波动100ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.1394,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.139,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.1394
+        1.139
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:28+08:00",
+      "checked_at": "2026-12-30T02:15:01+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1434,16 +1434,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:00+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.1394,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.139,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:21+08:00",
+          "checked_at": "2026-12-30T02:15:00+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1454,15 +1454,15 @@
     {
       "code": "022459",
       "name": "易方达中证A500ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.0545,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.0568,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.0545
+        1.0568
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:30+08:00",
+      "checked_at": "2026-12-30T02:15:10+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1471,16 +1471,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.0545,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.0568,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:29+08:00",
+          "checked_at": "2026-12-30T02:15:10+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1491,16 +1491,16 @@
     {
       "code": "022523",
       "name": "天弘标普500发起(QDII-FOF)D",
-      "nav_date": "2026-12-25",
-      "unit_nav": 2.1247,
+      "nav_date": "2026-12-28",
+      "unit_nav": 2.1214,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.1247
+        2.1214
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:29+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:08+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1508,16 +1508,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:07+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 2.1247,
+          "nav_date": "2026-12-28",
+          "unit_nav": 2.1214,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:07+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1528,16 +1528,16 @@
     {
       "code": "022525",
       "name": "天弘纳斯达克100指数发起(QDII)D",
-      "nav_date": "2026-12-25",
-      "unit_nav": 1.8974,
+      "nav_date": "2026-12-28",
+      "unit_nav": 1.8926,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.8974
+        1.8926
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:29+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:08+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1545,16 +1545,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:07+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 1.8974,
+          "nav_date": "2026-12-28",
+          "unit_nav": 1.8926,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:07+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1565,15 +1565,15 @@
     {
       "code": "024772",
       "name": "摩根标普港股通低波红利ETF发起式联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.0276,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.0313,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.0276
+        1.0313
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:24+08:00",
+      "checked_at": "2026-12-30T02:15:02+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1582,16 +1582,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:02+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.0276,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.0313,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:02+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1602,15 +1602,15 @@
     {
       "code": "025958",
       "name": "南方中证全指自由现金流ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 0.8839,
+      "nav_date": "2026-12-29",
+      "unit_nav": 0.8798,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.8839
+        0.8798
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:21+08:00",
+      "checked_at": "2026-12-30T02:14:59+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1619,16 +1619,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:58+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 0.8839,
+          "nav_date": "2026-12-29",
+          "unit_nav": 0.8798,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:58+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1639,16 +1639,16 @@
     {
       "code": "050025",
       "name": "博时标普500ETF联接A",
-      "nav_date": "2026-12-25",
-      "unit_nav": 5.3746,
+      "nav_date": "2026-12-28",
+      "unit_nav": 5.3679,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        5.3746
+        5.3679
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:29+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:07+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1656,16 +1656,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 5.3746,
+          "nav_date": "2026-12-28",
+          "unit_nav": 5.3679,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:27+08:00",
+          "checked_at": "2026-12-30T02:15:05+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1676,16 +1676,16 @@
     {
       "code": "160213",
       "name": "国泰纳斯达克100指数",
-      "nav_date": "2026-12-25",
-      "unit_nav": 4.188,
+      "nav_date": "2026-12-28",
+      "unit_nav": 4.176,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        4.188
+        4.176
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:26+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:05+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1693,16 +1693,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:24+08:00",
+          "checked_at": "2026-12-30T02:15:04+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 4.188,
+          "nav_date": "2026-12-28",
+          "unit_nav": 4.176,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:24+08:00",
+          "checked_at": "2026-12-30T02:15:04+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1713,16 +1713,16 @@
     {
       "code": "161130",
       "name": "易方达纳斯达克100ETF联接(QDII-LOF)A(人民币)",
-      "nav_date": "2026-12-25",
-      "unit_nav": 4.2044,
+      "nav_date": "2026-12-28",
+      "unit_nav": 4.1942,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        4.2044
+        4.1942
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:29+08:00",
-      "days_since_nav": 4,
+      "checked_at": "2026-12-30T02:15:09+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1730,16 +1730,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:08+08:00",
           "status": "ok",
-          "nav_date": "2026-12-25",
-          "unit_nav": 4.2044,
+          "nav_date": "2026-12-28",
+          "unit_nav": 4.1942,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:28+08:00",
+          "checked_at": "2026-12-30T02:15:08+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1750,15 +1750,15 @@
     {
       "code": "162412",
       "name": "华宝医疗ETF联接A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 0.583,
+      "nav_date": "2026-12-29",
+      "unit_nav": 0.5833,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        0.583
+        0.5833
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:19+08:00",
+      "checked_at": "2026-12-30T02:14:57+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1767,16 +1767,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 0.583,
+          "nav_date": "2026-12-29",
+          "unit_nav": 0.5833,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1787,15 +1787,15 @@
     {
       "code": "167301",
       "name": "方正富邦保险主题指数(LOF)A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 1.071,
+      "nav_date": "2026-12-29",
+      "unit_nav": 1.078,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        1.071
+        1.078
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:18+08:00",
+      "checked_at": "2026-12-30T02:14:57+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1804,16 +1804,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 1.071,
+          "nav_date": "2026-12-29",
+          "unit_nav": 1.078,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:17+08:00",
+          "checked_at": "2026-12-30T02:14:55+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1824,15 +1824,15 @@
     {
       "code": "501060",
       "name": "中金中证优选300指数(LOF)A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 2.3998,
+      "nav_date": "2026-12-29",
+      "unit_nav": 2.4048,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        2.3998
+        2.4048
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:27+08:00",
+      "checked_at": "2026-12-30T02:15:00+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1841,16 +1841,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:59+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 2.3998,
+          "nav_date": "2026-12-29",
+          "unit_nav": 2.4048,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:20+08:00",
+          "checked_at": "2026-12-30T02:14:59+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1861,15 +1861,15 @@
     {
       "code": "519002",
       "name": "华安安信消费混合A",
-      "nav_date": "2026-12-28",
-      "unit_nav": 4.421,
+      "nav_date": "2026-12-29",
+      "unit_nav": 4.432,
       "source": "eastmoney:pingzhongdata",
       "source_conflict": false,
       "same_day_source_values": [
-        4.421
+        4.432
       ],
       "error": null,
-      "checked_at": "2026-12-29T05:04:24+08:00",
+      "checked_at": "2026-12-30T02:15:03+08:00",
       "days_since_nav": 1,
       "stale_warning": false,
       "freshness_status": "recent",
@@ -1878,16 +1878,16 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:02+08:00",
           "status": "ok",
-          "nav_date": "2026-12-28",
-          "unit_nav": 4.421,
+          "nav_date": "2026-12-29",
+          "unit_nav": 4.432,
           "error": null
         },
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2026-12-29T05:04:23+08:00",
+          "checked_at": "2026-12-30T02:15:02+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
