@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:35:49+08:00",
+  "generated_at": "2027-01-01T07:43:45+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
   "fund_count": 26088,
   "newest_bulk_nav_date": "2026-12-31",
@@ -38987,9 +38987,9 @@
       "code": "007140",
       "name": "富国全球债券(QDII)美元现汇",
       "type": "QDII-混合债",
-      "nav_date": "2026-12-29",
-      "unit_nav": 0.1854,
-      "accum_nav": null,
+      "nav_date": "2026-12-30",
+      "unit_nav": 0.1852,
+      "accum_nav": 0.1962,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -47537,9 +47537,9 @@
       "code": "008368",
       "name": "富国亚洲收益债券(QDII)美元现汇",
       "type": "QDII-纯债",
-      "nav_date": "2026-12-29",
-      "unit_nav": 0.1573,
-      "accum_nav": null,
+      "nav_date": "2026-12-30",
+      "unit_nav": 0.1571,
+      "accum_nav": 0.1662,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -53180,9 +53180,9 @@
       "code": "009193",
       "name": "富国红利精选混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-29",
-      "unit_nav": 0.2615,
-      "accum_nav": null,
+      "nav_date": "2026-12-30",
+      "unit_nav": 0.2644,
+      "accum_nav": 0.2644,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -63152,9 +63152,9 @@
       "code": "010583",
       "name": "富国蓝筹精选股票(QDII)美元",
       "type": "QDII-普通股票",
-      "nav_date": "2026-12-29",
-      "unit_nav": 0.3621,
-      "accum_nav": null,
+      "nav_date": "2026-12-30",
+      "unit_nav": 0.3651,
+      "accum_nav": 0.3651,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -63206,9 +63206,9 @@
       "code": "010591",
       "name": "富国中国中小盘混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-29",
-      "unit_nav": 0.4148,
-      "accum_nav": null,
+      "nav_date": "2026-12-30",
+      "unit_nav": 0.4197,
+      "accum_nav": 0.4197,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -63638,9 +63638,9 @@
       "code": "010645",
       "name": "富国全球健康生活主题混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-29",
-      "unit_nav": 0.1134,
-      "accum_nav": null,
+      "nav_date": "2026-12-30",
+      "unit_nav": 0.1119,
+      "accum_nav": 0.1119,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -74204,9 +74204,9 @@
       "code": "012061",
       "name": "富国全球消费精选混合(QDII)美元",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-29",
-      "unit_nav": 0.2155,
-      "accum_nav": null,
+      "nav_date": "2026-12-30",
+      "unit_nav": 0.2159,
+      "accum_nav": 0.2159,
       "source": "eastmoney:lsjz-repair"
     },
     {
@@ -175337,9 +175337,9 @@
       "code": "025853",
       "name": "富国港股精选混合(QDII)美元现汇",
       "type": "QDII-混合偏股",
-      "nav_date": "2026-12-30",
-      "unit_nav": 0.1183,
-      "accum_nav": 0.1183,
+      "nav_date": "2026-12-31",
+      "unit_nav": 0.1186,
+      "accum_nav": 0.1186,
       "source": "eastmoney:lsjz-repair"
     },
     {
