@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:03:20+08:00",
+  "generated_at": "2027-01-02T02:28:04+08:00",
   "query_mode": "configured",
   "request_id": null,
   "fund_count": 51,
@@ -19,8 +19,8 @@
         2.7651
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:11+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -28,7 +28,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 2.7651,
@@ -37,7 +37,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -56,8 +56,8 @@
         2.457
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:15+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:42+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -65,7 +65,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 2.457,
@@ -74,7 +74,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -93,8 +93,8 @@
         5.895
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:11+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -102,7 +102,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 5.895,
@@ -111,7 +111,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -130,8 +130,8 @@
         4.9469
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:14+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:41+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -139,7 +139,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 4.9469,
@@ -148,7 +148,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -167,8 +167,8 @@
         1.365
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:20+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:50+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -176,7 +176,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.365,
@@ -185,7 +185,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -204,8 +204,8 @@
         1.0562
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:18+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:48+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -213,7 +213,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.0562,
@@ -222,7 +222,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -241,8 +241,8 @@
         1.2937
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:11+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:38+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -250,7 +250,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.2937,
@@ -259,7 +259,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -278,8 +278,8 @@
         1.5042
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:13+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:39+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -287,7 +287,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:38+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.5042,
@@ -296,7 +296,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:38+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -315,8 +315,8 @@
         2.1049
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:14+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:58+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -324,7 +324,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 2.1049,
@@ -333,7 +333,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -352,8 +352,8 @@
         2.1409
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:14+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:42+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -361,7 +361,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 2.1409,
@@ -370,7 +370,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -389,8 +389,8 @@
         2.0995
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:18+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:47+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -398,7 +398,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 2.0995,
@@ -407,7 +407,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -426,8 +426,8 @@
         1.2815
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:19+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:49+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -435,7 +435,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.2815,
@@ -444,7 +444,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -463,8 +463,8 @@
         1.1507
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:12+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -472,7 +472,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:38+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.1507,
@@ -481,7 +481,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:38+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -500,8 +500,8 @@
         1.3848
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:11+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:38+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -509,7 +509,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.3848,
@@ -518,7 +518,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -537,8 +537,8 @@
         0.803
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:13+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -546,7 +546,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 0.803,
@@ -555,7 +555,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -574,8 +574,8 @@
         0.5569
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:13+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -583,7 +583,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 0.5569,
@@ -592,7 +592,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -611,8 +611,8 @@
         0.8419
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:12+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -620,7 +620,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 0.8419,
@@ -629,7 +629,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -648,8 +648,8 @@
         2.1216
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:14+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:41+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -657,7 +657,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 2.1216,
@@ -666,7 +666,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -685,8 +685,8 @@
         2.0269
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:17+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:47+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -694,7 +694,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 2.0269,
@@ -703,7 +703,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -722,8 +722,8 @@
         2.4841
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:17+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:46+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -731,7 +731,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:45+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 2.4841,
@@ -740,7 +740,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:45+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -759,8 +759,8 @@
         1.0748
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:20+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:50+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -768,7 +768,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:19+08:00",
+          "checked_at": "2027-01-02T02:27:49+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.0748,
@@ -777,7 +777,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:19+08:00",
+          "checked_at": "2027-01-02T02:27:49+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -796,8 +796,8 @@
         1.9833
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:13+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:40+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -805,7 +805,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.9833,
@@ -814,7 +814,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -833,8 +833,8 @@
         1.9548
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:15+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:42+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -842,7 +842,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.9548,
@@ -851,7 +851,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -870,8 +870,8 @@
         1.6173
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:16+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:43+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -879,7 +879,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.6173,
@@ -888,7 +888,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -907,8 +907,8 @@
         1.4574
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:12+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -916,7 +916,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.4574,
@@ -925,7 +925,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -944,8 +944,8 @@
         0.7701
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:12+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:40+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -953,7 +953,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 0.7701,
@@ -962,7 +962,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:11+08:00",
+          "checked_at": "2027-01-02T02:27:39+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -981,8 +981,8 @@
         1.8895
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:17+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:46+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -990,7 +990,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.8895,
@@ -999,7 +999,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1018,8 +1018,8 @@
         1.8724
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:18+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:46+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1027,7 +1027,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.8724,
@@ -1036,7 +1036,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1055,8 +1055,8 @@
         1.08
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:19+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:48+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1064,7 +1064,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.08,
@@ -1073,7 +1073,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1092,8 +1092,8 @@
         2.4652
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:17+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:46+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1101,7 +1101,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:45+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 2.4652,
@@ -1110,7 +1110,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:45+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1129,8 +1129,8 @@
         1.6257
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:15+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:43+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1138,7 +1138,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.6257,
@@ -1147,7 +1147,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1166,8 +1166,8 @@
         1.2708
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:19+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:48+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1175,7 +1175,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.2708,
@@ -1184,7 +1184,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1203,8 +1203,8 @@
         1.5677
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:16+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:43+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1212,7 +1212,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.5677,
@@ -1221,7 +1221,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1240,8 +1240,8 @@
         1.5566
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:16+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:44+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1249,7 +1249,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.5566,
@@ -1258,7 +1258,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1277,8 +1277,8 @@
         1.5326
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:16+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:59+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1286,7 +1286,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.5326,
@@ -1295,7 +1295,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1314,8 +1314,8 @@
         1.3852
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:17+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:45+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1323,7 +1323,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.3852,
@@ -1332,7 +1332,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1351,8 +1351,8 @@
         1.3745
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:17+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:45+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1360,7 +1360,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:44+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.3745,
@@ -1369,7 +1369,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:44+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1388,8 +1388,8 @@
         1.1949
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:14+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:41+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1397,7 +1397,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.1949,
@@ -1406,7 +1406,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1425,8 +1425,8 @@
         1.1467
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:14+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:41+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1434,7 +1434,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.1467,
@@ -1443,7 +1443,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:13+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1462,8 +1462,8 @@
         1.0781
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:19+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:28:04+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1471,7 +1471,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.0781,
@@ -1480,7 +1480,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:18+08:00",
+          "checked_at": "2027-01-02T02:27:48+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1499,8 +1499,8 @@
         2.0989
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:18+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:47+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1508,7 +1508,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 2.0989,
@@ -1517,7 +1517,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1536,8 +1536,8 @@
         1.8684
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:18+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:47+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1545,7 +1545,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 1.8684,
@@ -1554,7 +1554,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:46+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1573,8 +1573,8 @@
         1.0472
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:15+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:58+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1582,7 +1582,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.0472,
@@ -1591,7 +1591,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:41+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1610,8 +1610,8 @@
         0.9097
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:13+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:41+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1619,7 +1619,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 0.9097,
@@ -1628,7 +1628,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1647,8 +1647,8 @@
         5.3056
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:17+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:46+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1656,7 +1656,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:45+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 5.3056,
@@ -1665,7 +1665,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:16+08:00",
+          "checked_at": "2027-01-02T02:27:45+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1684,8 +1684,8 @@
         4.12
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:16+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:45+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1693,7 +1693,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 4.12,
@@ -1702,7 +1702,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:15+08:00",
+          "checked_at": "2027-01-02T02:27:43+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1721,8 +1721,8 @@
         4.1404
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:19+08:00",
-      "days_since_nav": 2,
+      "checked_at": "2027-01-02T02:27:48+08:00",
+      "days_since_nav": 3,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1730,7 +1730,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "ok",
           "nav_date": "2026-12-30",
           "unit_nav": 4.1404,
@@ -1739,7 +1739,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:17+08:00",
+          "checked_at": "2027-01-02T02:27:47+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1758,8 +1758,8 @@
         0.5962
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:11+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1767,7 +1767,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 0.5962,
@@ -1776,7 +1776,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1795,8 +1795,8 @@
         1.095
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:11+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:39+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1804,7 +1804,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 1.095,
@@ -1813,7 +1813,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:09+08:00",
+          "checked_at": "2027-01-02T02:27:37+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1832,8 +1832,8 @@
         2.4345
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:13+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:42+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1841,7 +1841,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 2.4345,
@@ -1850,7 +1850,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:12+08:00",
+          "checked_at": "2027-01-02T02:27:40+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
@@ -1869,8 +1869,8 @@
         4.526
       ],
       "error": null,
-      "checked_at": "2027-01-01T02:03:15+08:00",
-      "days_since_nav": 1,
+      "checked_at": "2027-01-02T02:27:43+08:00",
+      "days_since_nav": 2,
       "stale_warning": false,
       "freshness_status": "recent",
       "retry_count": 0,
@@ -1878,7 +1878,7 @@
         {
           "source": "eastmoney:pingzhongdata",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "ok",
           "nav_date": "2026-12-31",
           "unit_nav": 4.526,
@@ -1887,7 +1887,7 @@
         {
           "source": "eastmoney:fundgz-dwjz",
           "attempt": 1,
-          "checked_at": "2027-01-01T02:03:14+08:00",
+          "checked_at": "2027-01-02T02:27:42+08:00",
           "status": "no_data",
           "nav_date": null,
           "unit_nav": null,
