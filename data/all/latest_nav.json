@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T07:43:45+08:00",
+  "generated_at": "2027-01-02T05:51:45+08:00",
   "coverage": "open-ended public funds from Eastmoney/AKShare; delayed/QDII recent history repaired from Eastmoney lsjz",
-  "fund_count": 26088,
+  "fund_count": 26092,
   "newest_bulk_nav_date": "2026-12-31",
   "funds": [
     {
@@ -41154,7 +41154,7 @@
     },
     {
       "code": "007455",
-      "name": "富国蓝筹精选股票(QDII)人民币",
+      "name": "富国蓝筹精选股票(QDII)人民币A",
       "type": "QDII-普通股票",
       "nav_date": "2026-12-30",
       "unit_nav": 2.446,
@@ -52995,6 +52995,24 @@
       "unit_nav": 1.1913,
       "accum_nav": 1.1913,
       "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "009159",
+      "name": "前海联合智选3个月持有混合(FOF)A",
+      "type": "FOF-稳健型",
+      "nav_date": "2026-12-30",
+      "unit_nav": 1.1294,
+      "accum_nav": 1.1294,
+      "source": "eastmoney:lsjz-repair"
+    },
+    {
+      "code": "009160",
+      "name": "前海联合智选3个月持有混合(FOF)C",
+      "type": "FOF-稳健型",
+      "nav_date": "2026-12-30",
+      "unit_nav": 1.1055,
+      "accum_nav": 1.1055,
+      "source": "eastmoney:lsjz-repair"
     },
     {
       "code": "009162",
@@ -107231,6 +107249,15 @@
       "source": "eastmoney:lsjz-repair"
     },
     {
+      "code": "016666",
+      "name": "英大延福养老目标2040三年持有混合发起(FOF)A",
+      "type": "FOF-均衡型",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0351,
+      "accum_nav": 1.0351,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "016667",
       "name": "景顺长城全球半导体芯片股票A(QDII-LOF)(美元现汇)",
       "type": "QDII-普通股票",
@@ -127868,6 +127895,15 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "019816",
+      "name": "英大延福养老目标2040三年持有混合发起(FOF)Y",
+      "type": "FOF-均衡型",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0475,
+      "accum_nav": 1.0475,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "019817",
       "name": "广发创业板ETF发起式联接E",
       "type": "指数型-股票",
@@ -131987,6 +132023,15 @@
       "nav_date": "2026-12-31",
       "unit_nav": 1.0842,
       "accum_nav": 1.0842,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "020389",
+      "name": "英大福鑫稳健养老一年持有偏债混合发起(FOF)",
+      "type": "FOF-稳健型",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -136811,15 +136856,6 @@
       "nav_date": "2026-12-31",
       "unit_nav": 1.2131,
       "accum_nav": 1.2655,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "020998",
-      "name": "南方臻利3个月定开债券发起C",
-      "type": "债券型-长债",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.069,
-      "accum_nav": 1.1796,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -146756,15 +146792,6 @@
       "nav_date": "2026-12-31",
       "unit_nav": 1.1047,
       "accum_nav": 1.1047,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "022219",
-      "name": "华润元大双鑫债券D",
-      "type": "债券型-混合二级",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.3531,
-      "accum_nav": 1.3531,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -160943,42 +160970,6 @@
       "source": "eastmoney:bulk-daily"
     },
     {
-      "code": "023985",
-      "name": "恒生前海恒利纯债E",
-      "type": "债券型-长债",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.0091,
-      "accum_nav": 1.0091,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "023986",
-      "name": "恒生前海恒悦纯债E",
-      "type": "债券型-长债",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.0705,
-      "accum_nav": 1.0705,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "023987",
-      "name": "恒生前海恒润纯债E",
-      "type": "债券型-长债",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.0853,
-      "accum_nav": 1.0853,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "023988",
-      "name": "恒生前海恒源昭利债券E",
-      "type": "债券型-混合二级",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.268,
-      "accum_nav": 1.376,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
       "code": "023989",
       "name": "博时上证科创板人工智能ETF发起式联接E",
       "type": "指数型-股票",
@@ -169871,15 +169862,6 @@
       "source": "eastmoney:bulk-daily"
     },
     {
-      "code": "025112",
-      "name": "恒生前海港股通价值混合E",
-      "type": "混合型-偏股",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.2521,
-      "accum_nav": 1.2521,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
       "code": "025113",
       "name": "东方红稳添利纯债D",
       "type": "债券型-长债",
@@ -173684,24 +173666,6 @@
       "nav_date": "2026-12-31",
       "unit_nav": 1.1881,
       "accum_nav": 1.1881,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "025641",
-      "name": "恒生前海恒祥纯债E",
-      "type": "债券型-长债",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.104,
-      "accum_nav": 1.104,
-      "source": "eastmoney:bulk-daily"
-    },
-    {
-      "code": "025642",
-      "name": "恒生前海恒裕债券E",
-      "type": "债券型-混合一级",
-      "nav_date": "2026-12-31",
-      "unit_nav": 1.1128,
-      "accum_nav": 1.1128,
       "source": "eastmoney:bulk-daily"
     },
     {
@@ -192977,19 +192941,19 @@
       "code": "028458",
       "name": "英大多元进取3个月持有混合发起(ETF-FOF)A",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-30",
-      "unit_nav": 0.9643,
-      "accum_nav": 0.9643,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-31",
+      "unit_nav": 0.9677,
+      "accum_nav": 0.9677,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028459",
       "name": "英大多元进取3个月持有混合发起(ETF-FOF)C",
       "type": "FOF-进取型",
-      "nav_date": "2026-12-30",
-      "unit_nav": 0.9638,
-      "accum_nav": 0.9638,
-      "source": "eastmoney:lsjz-repair"
+      "nav_date": "2026-12-31",
+      "unit_nav": 0.9672,
+      "accum_nav": 0.9672,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "028460",
@@ -198473,6 +198437,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "029500",
+      "name": "汇添富中证卫星产业指数A",
+      "type": "指数型-股票",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "029501",
+      "name": "汇添富中证卫星产业指数C",
+      "type": "指数型-股票",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "029506",
       "name": "华富上证综合指数增强A",
       "type": "指数型-股票",
@@ -199555,6 +199537,24 @@
     {
       "code": "029861",
       "name": "大成元腾优利债券C",
+      "type": "债券型-混合二级",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "029864",
+      "name": "兴全嘉和债券A",
+      "type": "债券型-混合二级",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "029865",
+      "name": "兴全嘉和债券C",
       "type": "债券型-混合二级",
       "nav_date": "2026-12-31",
       "unit_nav": 1.0,
@@ -218831,6 +218831,24 @@
       "source": "eastmoney:bulk-daily"
     },
     {
+      "code": "033115",
+      "name": "东方红嘉远均衡混合发起A",
+      "type": "混合型-偏股",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "033116",
+      "name": "东方红嘉远均衡混合发起C",
+      "type": "混合型-偏股",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
       "code": "033124",
       "name": "贝莱德稳裕63个月封闭债券",
       "type": "债券型-长债",
@@ -219441,6 +219459,24 @@
       "unit_nav": 1.0,
       "accum_nav": 1.0,
       "source": "eastmoney:lsjz-repair"
+    },
+    {
+      "code": "033808",
+      "name": "东方红致盛混合发起A",
+      "type": "混合型-偏股",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
+    },
+    {
+      "code": "033809",
+      "name": "东方红致盛混合发起C",
+      "type": "混合型-偏股",
+      "nav_date": "2026-12-31",
+      "unit_nav": 1.0,
+      "accum_nav": 1.0,
+      "source": "eastmoney:bulk-daily"
     },
     {
       "code": "033982",
